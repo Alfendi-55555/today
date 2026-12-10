@@ -1,13 +1,13 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T14:18:07Z",
+ "generated_at": "2026-12-10T17:53:25Z",
  "source": "Wikipedia (en) — On this day",
  "translation": {
   "models": [
    "gemini-2.5-flash"
   ],
-  "translated": 240,
-  "total": 844,
+  "translated": 726,
+  "total": 846,
   "complete": false
  },
  "selected": [
@@ -554,15 +554,15 @@
      "description": "General-knowledge encyclopaedia",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "브리태니커 백과사전",
+     "description_ko": "종합 지식 백과사전"
     },
     {
      "title": "History of the Encyclopædia Britannica",
      "description": "",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/1913FebBrittanica.jpg/330px-1913FebBrittanica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/History_of_the_Encyclop%C3%A6dia_Britannica",
-     "title_ko": null,
+     "title_ko": "브리태니커 백과사전의 역사",
      "description_ko": null
     }
    ],
@@ -577,51 +577,51 @@
      "description": "English astronomer, mathematician and physicist (1656–1742)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Edmund_Halley.jpg/330px-Edmund_Halley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Edmond_Halley",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "에드먼드 핼리",
+     "description_ko": "영국의 천문학자, 수학자이자 물리학자 (1656–1742)"
     },
     {
      "title": "De motu corporum in gyrum",
      "description": "1684 document by Isaac Newton containing mathematical derivations of Kepler's laws",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/De_motu_corporum_in_gyrum",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "원운동에서의 물체의 운동에 관하여",
+     "description_ko": "케플러 법칙의 수학적 유도를 담고 있는 아이작 뉴턴의 1684년 문서"
     },
     {
      "title": "Isaac Newton",
      "description": "English physicist and polymath (1642–1727)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg/330px-Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아이작 뉴턴",
+     "description_ko": "영국의 물리학자이자 박학다식가 (1642–1727)"
     },
     {
      "title": "Kepler's laws of planetary motion",
      "description": "Laws describing planetary orbits",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Kepler_laws_diagram.svg/330px-Kepler_laws_diagram.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kepler's_laws_of_planetary_motion",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "케플러의 행성 운동 법칙",
+     "description_ko": "행성의 궤도를 설명하는 법칙"
     },
     {
      "title": "Gravity",
      "description": "Attraction of masses and energy",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/UGC_1810_and_UGC_1813_in_Arp_273_%28captured_by_the_Hubble_Space_Telescope%29.jpg/330px-UGC_1810_and_UGC_1813_in_Arp_273_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Gravity",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "중력",
+     "description_ko": "질량과 에너지의 인력"
     },
     {
      "title": "Royal Society",
      "description": "British learned society",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/38/Royal_Society_logo.png/330px-Royal_Society_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Royal_Society",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "왕립 학회",
+     "description_ko": "영국의 학술 단체"
     }
    ],
-   "text_ko": null
+   "text_ko": "에드먼드 핼리는 아이작 뉴턴이 중력 이론을 바탕으로 케플러 법칙을 유도한 논문인 《원운동에서의 물체의 운동에 관하여》를 왕립 학회에 제출했다."
   },
   {
    "year": 1508,
@@ -632,51 +632,51 @@
      "description": "Italian state from 756 to 1870",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Flag_of_the_Papal_States_%28pre_1808%29.svg/330px-Flag_of_the_Papal_States_%28pre_1808%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Papal_States",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "교황령",
+     "description_ko": "756년부터 1870년까지 존재했던 이탈리아의 국가"
     },
     {
      "title": "Kingdom of France",
      "description": "Country in Western Europe (843–1792; 1814–1830)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Royal_Standard_of_the_King_of_France.svg/330px-Royal_Standard_of_the_King_of_France.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kingdom_of_France",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "프랑스 왕국",
+     "description_ko": "서유럽의 국가 (843–1792; 1814–1830)"
     },
     {
      "title": "Kingdom of Aragon",
      "description": "Kingdom in Iberia from 1035 to 1707",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Reino_de_Arag%C3%B3n.svg/330px-Reino_de_Arag%C3%B3n.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aragon",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아라곤 왕국",
+     "description_ko": "1035년부터 1707년까지 이베리아반도에 있던 왕국"
     },
     {
      "title": "Holy Roman Empire",
      "description": "European political entity (800/962–1806)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg/330px-Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "신성 로마 제국",
+     "description_ko": "유럽의 정치체 (800/962–1806)"
     },
     {
      "title": "War of the League of Cambrai",
      "description": "Fourth & Fifth phase of the Italian Wars (1508–1516)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Italia._Cambiamenti_territoriali_%281495-1535%29.png/330px-Italia._Cambiamenti_territoriali_%281495-1535%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/War_of_the_League_of_Cambrai",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "캉브레 동맹 전쟁",
+     "description_ko": "이탈리아 전쟁의 제4차 및 제5차 단계 (1508–1516)"
     },
     {
      "title": "Republic of Venice",
      "description": "Maritime republic in Italy (697–1797)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Variant_war_flag_of_the_Serene_Republic_of_Venice.svg/330px-Variant_war_flag_of_the_Serene_Republic_of_Venice.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "베네치아 공화국",
+     "description_ko": "이탈리아의 해상 공화국 (697–1797)"
     }
    ],
-   "text_ko": null
+   "text_ko": "교황령, 프랑스, 아라곤, 신성 로마 제국은 베네치아 공화국에 대항하는 동맹인 캉브레 동맹을 결성했다."
   }
  ],
  "events": [
@@ -689,56 +689,56 @@
      "description": "Late-season tornado outbreak in the U.S. Mississippi Valley",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tornado_outbreak_of_December_10%E2%80%9311%2C_2021.png/330px-Tornado_outbreak_of_December_10%E2%80%9311%2C_2021.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_December_10%E2%80%9311%2C_2021",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "2021년 12월 10일~11일 토네이도 발생",
+     "description_ko": "미국 미시시피강 유역의 시즌 후반 토네이도 발생"
     },
     {
      "title": "Central United States",
      "description": "Geographical region of the United States",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pass_over_Canada_and_Central_United_States_at_Night.ogv/330px-Pass_over_Canada_and_Central_United_States_at_Night.ogv.jpg",
      "url": "https://en.wikipedia.org/wiki/Central_United_States",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미국 중부",
+     "description_ko": "미국의 지리적 지역"
     },
     {
      "title": "Midwestern United States",
      "description": "Census region of the United States",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gateway_Arch_-_St._Louis%2C_Missouri.jpg/330px-Gateway_Arch_-_St._Louis%2C_Missouri.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Midwestern_United_States",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미국 중서부",
+     "description_ko": "미국의 인구조사 지역"
     },
     {
      "title": "Southern United States",
      "description": "One of the four census regions of the US",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Andrew_Jackson_monument%2C_New_Orleans%2C_USA.jpg/330px-Andrew_Jackson_monument%2C_New_Orleans%2C_USA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Southern_United_States",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미국 남부",
+     "description_ko": "미국의 4대 인구조사 지역 중 하나"
     },
     {
      "title": "United States",
      "description": "Country primarily in North America",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/330px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/United_States",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미국",
+     "description_ko": "주로 북아메리카에 위치한 국가"
     },
     {
      "title": "Kentucky",
      "description": "U.S. state",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Flag_of_Kentucky.svg/330px-Flag_of_Kentucky.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kentucky",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "켄터키주",
+     "description_ko": "미국의 주"
     },
     {
      "title": "2021 Western Kentucky tornado",
      "description": "Deadly EF4 tornado in Kentucky, United States",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Western_Kentucky_tornado_near_Cayce.jpg/330px-Western_Kentucky_tornado_near_Cayce.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/2021_Western_Kentucky_tornado",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "2021년 서부 켄터키 토네이도",
+     "description_ko": "미국 켄터키주에서 발생한 치명적인 EF4 토네이도"
     },
     {
      "title": "Edwardsville, Illinois",
@@ -757,7 +757,7 @@
      "description_ko": "2021년 아마존 물류창고 토네이도 내습"
     }
    ],
-   "text_ko": null
+   "text_ko": "광범위하고 치명적이며 맹렬한 토네이도 발생이 미국 중부, 중서부, 남부 지역을 강타했다. 토네이도로 인해 89명이 사망했으며, 대부분의 사망자는 켄터키주에서 발생했다. 이곳에서는 단일 토네이도로 57명이 사망하고 수백 명이 부상을 입었다. 일리노이주 에드워즈빌의 또 다른 토네이도는 아마존 물류창고를 타격해 근로자 6명이 사망했다."
   },
   {
    "year": 2019,
@@ -768,11 +768,11 @@
      "description": "2019 mass shooting in the Czech Republic",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ostrava%2C_Poruba%2C_budova_Fakultn%C3%AD_nemocnice_II.jpg/330px-Ostrava%2C_Poruba%2C_budova_Fakultn%C3%AD_nemocnice_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Ostrava_hospital_shooting",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "오스트라바 병원 총기 난사 사건",
+     "description_ko": "2019년 체코의 대규모 총기 난사 사건"
     }
    ],
-   "text_ko": null
+   "text_ko": "체코에서 발생한 오스트라바 병원 습격 사건으로 범인을 포함해 8명이 사망했다."
   },
   {
    "year": 2017,
@@ -783,19 +783,19 @@
      "description": "Salafi jihadist militant organisation",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Islamic_State_flag.svg/330px-Islamic_State_flag.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Islamic_State",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "이슬람 국가",
+     "description_ko": "살라피 지하디스트 무장 단체"
     },
     {
      "title": "Iraq",
      "description": "Country in West Asia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/330px-Flag_of_Iraq.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Iraq",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "이라크",
+     "description_ko": "서아시아의 국가"
     }
    ],
-   "text_ko": null
+   "text_ko": "ISIL이 이라크에서 패배했다."
   },
   {
    "year": 2016,
@@ -806,27 +806,27 @@
      "description": "Terrorist attack",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Vodafone_Arena.jpg/330px-Vodafone_Arena.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/2016_Be%C5%9Fikta%C5%9F_bombings",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "2016년 베식타시 폭탄 테러",
+     "description_ko": "테러 공격"
     },
     {
      "title": "Beşiktaş Stadium",
      "description": "Football stadium in Beşiktaş, Istanbul, Turkey",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/T%C3%BCpra%C5%9F_Stadyumu_20231011_2.jpg/330px-T%C3%BCpra%C5%9F_Stadyumu_20231011_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_Stadium",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "베식타시 경기장",
+     "description_ko": "튀르키예 이스탄불 베식타시에 위치한 축구 경기장"
     },
     {
      "title": "Istanbul",
      "description": "Largest city in Turkey",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Istanbul",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "이스탄불",
+     "description_ko": "튀르키예에서 가장 큰 도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "튀르키예 이스탄불의 축구 경기장 밖에서 두 차례의 폭발이 일어나 38명이 사망하고 166명이 부상을 입었다."
   },
   {
    "year": 2015,
@@ -837,35 +837,35 @@
      "description": "Military and political conflict in northern Syria",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rojava_Collage.jpg/330px-Rojava_Collage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Rojava_Revolution",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "로자바 혁명",
+     "description_ko": "시리아 북부의 군사적·정치적 분쟁"
     },
     {
      "title": "Syrian Democratic Council",
      "description": "Political wing of the Syrian Democratic Forces",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Seal_of_MSD.png/330px-Seal_of_MSD.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Syrian_Democratic_Council",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "시리아 민주 평의회",
+     "description_ko": "시리아 민주군의 정치적 날개"
     },
     {
      "title": "Al-Malikiyah",
      "description": "City in al-Hasakah, Syria",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Al-Malikiyah",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "알말리키야",
+     "description_ko": "시리아 알하사카주의 도시"
     },
     {
      "title": "Syrian Democratic Forces",
      "description": "Alliance in the Syrian civil war (2015–2026)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Flag_of_Syrian_Democratic_Forces.svg/330px-Flag_of_Syrian_Democratic_Forces.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Syrian_Democratic_Forces",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "시리아 민주군",
+     "description_ko": "시리아 내전의 동맹 (2015–2026)"
     }
    ],
-   "text_ko": null
+   "text_ko": "로자바 분쟁: 시리아 민주 평의회가 시리아 북동부의 데릭에 설립되어 시리아 민주군의 정치적 날개를 형성했다."
   },
   {
    "year": 2014,
@@ -876,35 +876,35 @@
      "description": "Palestinian politician (1959–2014)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ziad_Abu_Ein.jpeg/330px-Ziad_Abu_Ein.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Ziad_Abu_Ein",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "지아드 아부 아인",
+     "description_ko": "팔레스타인의 정치인 (1959–2014)"
     },
     {
      "title": "Israel Defense Forces",
      "description": "Combined military forces of Israel",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Badge_of_the_Israeli_Defense_Forces_2022_version.svg/330px-Badge_of_the_Israeli_Defense_Forces_2022_version.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Israel_Defense_Forces",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "이스라엘 방위군",
+     "description_ko": "이스라엘의 연합 군사력"
     },
     {
      "title": "Turmus Ayya",
      "description": "Palestinian village in Ramallah and al-Bireh Governorate, West Bank",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Town_center_view_of_Turmus_Ayya%2C_June_2026.jpg/330px-Town_center_view_of_Turmus_Ayya%2C_June_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Turmus_Ayya",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "투르무스아야",
+     "description_ko": "요르단강 서안 지구 라말라알비라주의 팔레스타인 마을"
     },
     {
      "title": "Ramallah",
      "description": "City in the West Bank, Palestine",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Palestine_Medical_Complex_002.jpg/330px-Palestine_Medical_Complex_002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Ramallah",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "라말라",
+     "description_ko": "팔레스타인 서안 지구의 도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "팔레스타인의 장관 지아드 아부 아인이 라말라의 마을(투르무스아야)에서 이스라엘군의 시위 진압 이후 사망했다."
   },
   {
    "year": 2005,
@@ -915,27 +915,27 @@
      "description": "2005 aviation accident",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/JAT_Yugoslav_Airlines_DC-9-32%3B_YU-AJH%40ZRH%3B28.09.1997_%286470790637%29.jpg/330px-JAT_Yugoslav_Airlines_DC-9-32%3B_YU-AJH%40ZRH%3B28.09.1997_%286470790637%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Sosoliso_Airlines_Flight_1145",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "소솔리소 항공 1145편 추락 사고",
+     "description_ko": "2005년 항공 사고"
     },
     {
      "title": "Port Harcourt International Airport",
      "description": "International airport serving Port Harcourt, Nigeria",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Port_Harcourt_International_Airport",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "포르트하커트 국제공항",
+     "description_ko": "나이지리아 포르트하커트를 서비스하는 국제공항"
     },
     {
      "title": "Nigeria",
      "description": "Country in West Africa",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/330px-Flag_of_Nigeria.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Nigeria",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "나이지리아",
+     "description_ko": "서아프리카의 국가"
     }
    ],
-   "text_ko": null
+   "text_ko": "나이지리아 포르트하커트 국제공항에서 소솔리소 항공 1145편이 추락하여 108명이 사망했다."
   },
   {
    "year": 1999,
@@ -946,19 +946,19 @@
      "description": "Prime Minister of New Zealand from 1999 to 2008",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Helen_Clark_official_photo_%28cropped%29.jpg/330px-Helen_Clark_official_photo_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Helen_Clark",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "헬렌 클라크",
+     "description_ko": "1999년부터 2008년까지 뉴질랜드의 총리"
     },
     {
      "title": "Prime Minister of New Zealand",
      "description": "Head of government",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/330px-Flag_of_New_Zealand.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_New_Zealand",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "뉴질랜드의 총리",
+     "description_ko": "정부 수반"
     }
    ],
-   "text_ko": null
+   "text_ko": "헬렌 클라크가 뉴질랜드의 총리로 취임했다. 그녀는 이 직책을 맡은 두 번째 여성이자 선거 이후 취임한 최초의 여성이다."
   },
   {
    "year": 1996,
@@ -969,19 +969,19 @@
      "description": "Supreme law of South Africa",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Coat_of_arms_of_South_Africa_%28heraldic%29.svg/330px-Coat_of_arms_of_South_Africa_%28heraldic%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Constitution_of_South_Africa",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "남아프리카 공화국 헌법",
+     "description_ko": "남아프리카 공화국의 최고 법률"
     },
     {
      "title": "Nelson Mandela",
      "description": "President of South Africa from 1994 to 1999",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/330px-Nelson_Mandela_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Nelson_Mandela",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "넬슨 만델라",
+     "description_ko": "1994년부터 1999년까지 남아프리카 공화국의 대통령"
     }
    ],
-   "text_ko": null
+   "text_ko": "넬슨 만델라에 의해 남아프리카 공화국의 새로운 헌법이 공포되었다."
   },
   {
    "year": 1995,
@@ -992,27 +992,27 @@
      "description": "Land service branch of the Israel Defense Forces",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/IDF_GOC_Army_Headquarters_From_2020_%28Alternative%29.svg/330px-IDF_GOC_Army_Headquarters_From_2020_%28Alternative%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Israeli_Ground_Forces",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "이스라엘 지상군",
+     "description_ko": "이스라엘 방위군의 육군 서비스 부문"
     },
     {
      "title": "Nablus",
      "description": "Palestinian city in the northern West Bank",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Nablus_2013.jpg/330px-Nablus_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Nablus",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "나블루스",
+     "description_ko": "서안 지구 북부에 위치한 팔레스타인의 도시"
     },
     {
      "title": "Oslo I Accord",
      "description": "1993 Israel–Palestine Liberation Organization agreement",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bill_Clinton%2C_Yitzhak_Rabin%2C_Yasser_Arafat_at_the_White_House_1993-09-13.jpg/330px-Bill_Clinton%2C_Yitzhak_Rabin%2C_Yasser_Arafat_at_the_White_House_1993-09-13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Oslo_I_Accord",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "오슬로 협정 I",
+     "description_ko": "1993년 이스라엘-팔레스타인 해방 기구 협정"
     }
    ],
-   "text_ko": null
+   "text_ko": "이스라엘 군대가 오슬로 협정의 조건에 따라 나블루스에서 철수했다."
   },
   {
    "year": 1994,
@@ -1023,43 +1023,43 @@
      "description": "Systematic campaign in Rwanda, 1994",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Nyamata_Memorial_Site_13.jpg/330px-Nyamata_Memorial_Site_13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Rwandan_genocide",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "르완다 학살",
+     "description_ko": "1994년 르완다에서 일어난 체계적인 캠페인"
     },
     {
      "title": "Maurice Baril",
      "description": "Canadian military officer",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Maurice_Baril.JPG/330px-Maurice_Baril.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Maurice_Baril",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "모리스 바릴",
+     "description_ko": "캐나다의 군인"
     },
     {
      "title": "Secretary-General of the United Nations",
      "description": "Head of the United Nations Secretariat",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/330px-Emblem_of_the_United_Nations.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "유엔 사무총장",
+     "description_ko": "유엔 사무국의 수장"
     },
     {
      "title": "United Nations Department of Peace Operations",
      "description": "Department of the United Nations",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/330px-Emblem_of_the_United_Nations.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/United_Nations_Department_of_Peace_Operations",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "유엔 평화활동국",
+     "description_ko": "유엔의 부서"
     },
     {
      "title": "United Nations Assistance Mission for Rwanda",
      "description": "1993 peacekeeping mission",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/330px-Emblem_of_the_United_Nations.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/United_Nations_Assistance_Mission_for_Rwanda",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "유엔 르완다 지원단",
+     "description_ko": "1993년 평화유지 임무"
     }
    ],
-   "text_ko": null
+   "text_ko": "르완다 학살: UN 사무총장의 군사 고문이자 평화유지활동국 군사국장인 모리스 바릴이 UNAMIR의 철수를 권고했다."
   },
   {
    "year": 1993,
@@ -1070,35 +1070,35 @@
      "description": "Defunct coal mine in Sunderland, UK (1835–1993)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wearmouth_Colliery%2C_miners_in_cage.jpg/330px-Wearmouth_Colliery%2C_miners_in_cage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Monkwearmouth_Colliery",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "몽웨어머스 탄광",
+     "description_ko": "영국 선덜랜드에 있던 폐쇄된 탄광 (1835–1993)"
     },
     {
      "title": "Sunderland",
      "description": "City in Tyne and Wear, England",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/SunderlandBridges.jpg/330px-SunderlandBridges.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Sunderland",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "선덜랜드",
+     "description_ko": "영국 타인위어주의 도시"
     },
     {
      "title": "County Durham",
      "description": "County of England",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Pasture_south_of_Middleton_in_Teesdale_-_geograph.org.uk_-_2186636_%28cropped%2C_edited_%282%29%29.jpg/330px-Pasture_south_of_Middleton_in_Teesdale_-_geograph.org.uk_-_2186636_%28cropped%2C_edited_%282%29%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/County_Durham",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "더럼주",
+     "description_ko": "영국의 주"
     },
     {
      "title": "List of coalfields",
      "description": "",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Panaromic_View_of_Dudhichua_Coal_Mine_of_NCL.jpg/330px-Panaromic_View_of_Dudhichua_Coal_Mine_of_NCL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/List_of_coalfields",
-     "title_ko": null,
+     "title_ko": "탄광 목록",
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마지막 교대조가 선덜랜드의 웨어머스 탄광을 떠난다. 156년 된 이 광산의 폐쇄는 중세 시대부터 운영되어 온 유서 깊은 더럼 카운티 탄광 지대의 종말을 의미한다."
   },
   {
    "year": 1992,
@@ -1310,7 +1310,7 @@
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Emblem_of_Israel_alternative_gold.svg/330px-Emblem_of_Israel_alternative_gold.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel",
      "title_ko": "이스라엘의 총리",
-     "description_ko": null
+     "description_ko": "정부 수반"
     },
     {
      "title": "Menachem Begin",
@@ -1853,31 +1853,31 @@
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Collage_infobox_for_Spanish-American_War.jpg/330px-Collage_infobox_for_Spanish-American_War.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Spanish%E2%80%93American_War",
      "title_ko": "미국-스페인 전쟁",
-     "description_ko": null
+     "description_ko": "스페인과 미국 간의 1898년 분쟁"
     },
     {
      "title": "Treaty of Paris (1898)",
      "description": "Treaty ending the Spanish–American War",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Flag_of_the_United_States_%281896%E2%80%931908%29.svg/330px-Flag_of_the_United_States_%281896%E2%80%931908%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1898)",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "파리 조약 (1898년)",
+     "description_ko": "미국-스페인 전쟁을 종식시킨 조약"
     },
     {
      "title": "Cuba",
      "description": "Country in the Caribbean",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/330px-Flag_of_Cuba.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Cuba",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "쿠바",
+     "description_ko": "카리브해의 국가"
     },
     {
      "title": "Philippines",
      "description": "Archipelagic country in Southeast Asia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/330px-Flag_of_the_Philippines.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Philippines",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "필리핀",
+     "description_ko": "동남아시아의 군도 국가"
     }
    ],
    "text_ko": "미국-스페인 전쟁: 파리 조약이 체결되어 전쟁이 공식적으로 종결됐다. 스페인은 쿠바의 통치권을 미국에 이양하고, 미국은 필리핀의 대가로 스페인에 2,000만 달러를 지불하기로 합의했다."
@@ -1891,19 +1891,19 @@
      "description": "French symbolist writer (1873–1907)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Alfred_Jarry.jpg/330px-Alfred_Jarry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Alfred_Jarry",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "알프레드 자리",
+     "description_ko": "프랑스의 상징주의 작가 (1873년~1907년)"
     },
     {
      "title": "Ubu Roi",
      "description": "1896 play by Alfred Jarry",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Programme_for_the_premi%C3%A8re_of_Ubu_Roi.jpg/330px-Programme_for_the_premi%C3%A8re_of_Ubu_Roi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Ubu_Roi",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "유부 왕",
+     "description_ko": "알프레드 자리의 1896년 희곡"
     }
    ],
-   "text_ko": null
+   "text_ko": "알프레드 자리의 연극 '유부 왕'이 파리에서 초연되었다. 공연이 끝난 후 소요 사태가 벌어졌다."
   },
   {
    "year": 1877,
@@ -1914,35 +1914,58 @@
      "description": "Eleventh and penultimate conflict of the Russo-Turkish wars",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/MixCollage-15-Jan-2024-08-56-PM-4371.jpg/330px-MixCollage-15-Jan-2024-08-56-PM-4371.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Russo-Turkish_War_(1877%E2%80%931878)",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "러시아-튀르크 전쟁 (1877년~1878년)",
+     "description_ko": "러시아-튀르크 전쟁 중 11번째이자 끝에서 두 번째인 분쟁"
     },
     {
      "title": "Siege of Plevna",
      "description": "1877 battle of the Russo-Turkish War",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Grivita_1877.jpg/330px-Grivita_1877.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Siege_of_Plevna",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "플레븐 공성전",
+     "description_ko": "러시아-튀르크 전쟁의 1877년 전투"
     },
     {
      "title": "Ottoman Empire",
      "description": "Former empire (c. 1299–1922)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg/330px-Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Ottoman_Empire",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "오스만 제국",
+     "description_ko": "과거의 제국 (약 1299년~1922년)"
     },
     {
      "title": "Liberation of Bulgaria",
      "description": "Formation of a national identity in Ottoman Bulgaria",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bulgaria-SanStefano_-%281878%29-byTodorBozhinov.png/330px-Bulgaria-SanStefano_-%281878%29-byTodorBozhinov.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Liberation_of_Bulgaria",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "불가리아의 해방",
+     "description_ko": "오스만령 불가리아에서의 민족 정체성 형성"
     }
    ],
-   "text_ko": null
+   "text_ko": "러시아-튀르크 전쟁: 러시아 군대가 5개월간의 공성전 끝에 플레븐을 점령했다. 살아남은 2만 5천 명의 튀르크 수비대가 항복했다. 러시아의 승리는 전쟁의 결과와 불가리아의 독립에 결정적이었다."
+  },
+  {
+   "year": 1869,
+   "text": "Approval of women's suffrage in Wyoming, the first U.S. territory to grant it.",
+   "pages": [
+    {
+     "title": "Wyoming",
+     "description": "U.S. state",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Wyoming.svg/330px-Flag_of_Wyoming.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "url": "https://en.wikipedia.org/wiki/Wyoming",
+     "title_ko": "와이오밍주",
+     "description_ko": "미국의 주"
+    },
+    {
+     "title": "United States",
+     "description": "Country primarily in North America",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/330px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "url": "https://en.wikipedia.org/wiki/United_States",
+     "title_ko": "미국",
+     "description_ko": "주로 북아메리카에 위치한 국가"
+    }
+   ],
+   "text_ko": "여성 참정권을 부여한 최초의 미국 영토인 와이오밍주에서 여성 참정권이 승인되었다."
   },
   {
    "year": 1864,
@@ -1953,43 +1976,43 @@
      "description": "1864 military campaign of the American Civil War",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/F.O.C._Darley_and_Alexander_Hay_Ritchie_-_Sherman%27s_March_to_the_Sea.jpg/330px-F.O.C._Darley_and_Alexander_Hay_Ritchie_-_Sherman%27s_March_to_the_Sea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Sherman's_March_to_the_Sea",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "셔먼의 바다로의 진격",
+     "description_ko": "미국 남북 전쟁의 1864년 군사 작전"
     },
     {
      "title": "William Tecumseh Sherman",
      "description": "United States Army general (1820–1891)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gen._William_T._Sherman_-_NARA_-_525970.jpg/330px-Gen._William_T._Sherman_-_NARA_-_525970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/William_Tecumseh_Sherman",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "윌리엄 테큐머 셔먼",
+     "description_ko": "미국 육군 장군 (1820년~1891년)"
     },
     {
      "title": "Union army",
      "description": "Land branch of the army that fought for the Union during the American Civil War",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_the_United_States_%281863%E2%80%931865%29.svg/330px-Flag_of_the_United_States_%281863%E2%80%931865%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Union_army",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "북군",
+     "description_ko": "미국 남북 전쟁 중 북부를 위해 싸운 육군의 부문"
     },
     {
      "title": "Confederate States of America",
      "description": "Unrecognized state in North America (1861–1865)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg/330px-Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Confederate_States_of_America",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아메리카 연합국",
+     "description_ko": "북아메리카의 승인받지 못한 국가 (1861년~1865년)"
     },
     {
      "title": "Savannah, Georgia",
      "description": "City in Georgia, United States",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Savannah.tif/lossy-page1-330px-Savannah.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Savannah%2C_Georgia",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "조지아주 서번트",
+     "description_ko": "미국 조지아주의 도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "남북 전쟁: 셔먼의 바다로의 진격: 윌리엄 테큐머 셔먼 소장이 이끄는 북군 부대가 조지아주 서번트의 남군 외곽 방어선에 도달했다."
   },
   {
    "year": 1861,
@@ -2000,27 +2023,27 @@
      "description": "1861–1865 conflict in the United States",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/330px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/American_Civil_War",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미국 남북 전쟁",
+     "description_ko": "미국의 1861년~1865년 분쟁"
     },
     {
      "title": "Confederate States of America",
      "description": "Unrecognized state in North America (1861–1865)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg/330px-Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Confederate_States_of_America",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아메리카 연합국",
+     "description_ko": "북아메리카의 승인받지 못한 국가 (1861년~1865년)"
     },
     {
      "title": "Kentucky",
      "description": "U.S. state",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Flag_of_Kentucky.svg/330px-Flag_of_Kentucky.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kentucky",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "켄터키주",
+     "description_ko": "미국의 주"
     }
    ],
-   "text_ko": null
+   "text_ko": "남북 전쟁: 아메리카 연합국은 켄터키주를 연합국의 12번째 주로 선포하는 경쟁 주 정부의 선언을 수용했다."
   },
   {
    "year": 1861,
@@ -2039,7 +2062,7 @@
      "description": "Country in Southeast Asia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Vietnam.svg/330px-Flag_of_Vietnam.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Vietnam",
-     "title_ko": null,
+     "title_ko": "베트남",
      "description_ko": "동남아시아의 국가"
     },
     {
@@ -2051,7 +2074,7 @@
      "description_ko": "돛을 단 화물선"
     }
    ],
-   "text_ko": null
+   "text_ko": "베트남 남부의 반식민지 게릴라 지도자인 응우옌쭝쭈륵이 이끄는 세력이 프랑스의 로르카선 레스페랑스호를 격침했다."
   },
   {
    "year": 1817,
@@ -2062,19 +2085,19 @@
      "description": "U.S. state",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Flag_of_Mississippi.svg/330px-Flag_of_Mississippi.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Mississippi",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미시시피주",
+     "description_ko": "미국의 주"
     },
     {
      "title": "U.S. state",
      "description": "Constituent polity of the United States",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Map_of_USA_with_state_names_2.svg/330px-Map_of_USA_with_state_names_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/U.S._state",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미국의 주",
+     "description_ko": "미국의 구성 단위"
     }
    ],
-   "text_ko": null
+   "text_ko": "미시시피주가 미국의 20번째 주로 가입했다."
   },
   {
    "year": 1799,
@@ -2085,11 +2108,11 @@
      "description": "Reference value of length",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Measurement_unit.jpg/330px-Measurement_unit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Unit_of_length",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "길이의 단위",
+     "description_ko": "길이의 기준값"
     }
    ],
-   "text_ko": null
+   "text_ko": "프랑스가 미터를 공식 길이 단위로 채택했다."
   },
   {
    "year": 1768,
@@ -2100,11 +2123,11 @@
      "description": "General-knowledge encyclopaedia",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "브리태니커 백과사전",
+     "description_ko": "종합 지식 백과사전"
     }
    ],
-   "text_ko": null
+   "text_ko": "브리태니커 백과사전 초판이 발행되었다."
   },
   {
    "year": 1684,
@@ -2115,43 +2138,43 @@
      "description": "English physicist and polymath (1642–1727)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg/330px-Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아이작 뉴턴",
+     "description_ko": "영국의 물리학자이자 박학다식가 (1642–1727)"
     },
     {
      "title": "Kepler's laws of planetary motion",
      "description": "Laws describing planetary orbits",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Kepler_laws_diagram.svg/330px-Kepler_laws_diagram.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kepler's_laws_of_planetary_motion",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "케플러의 행성 운동 법칙",
+     "description_ko": "행성의 궤도를 설명하는 법칙"
     },
     {
      "title": "De motu corporum in gyrum",
      "description": "1684 document by Isaac Newton containing mathematical derivations of Kepler's laws",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/De_motu_corporum_in_gyrum",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "원운동에서의 물체의 운동에 관하여",
+     "description_ko": "케플러 법칙의 수학적 유도를 담고 있는 아이작 뉴턴의 1684년 문서"
     },
     {
      "title": "Royal Society",
      "description": "British learned society",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/38/Royal_Society_logo.png/330px-Royal_Society_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Royal_Society",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "왕립 학회",
+     "description_ko": "영국의 학술 단체"
     },
     {
      "title": "Edmond Halley",
      "description": "English astronomer, mathematician and physicist (1656–1742)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Edmund_Halley.jpg/330px-Edmund_Halley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Edmond_Halley",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "에드먼드 핼리",
+     "description_ko": "영국의 천문학자, 수학자이자 물리학자 (1656–1742)"
     }
    ],
-   "text_ko": null
+   "text_ko": "에드먼드 핼리가 왕립 학회에서 아이작 뉴턴의 논문 '회전하는 물체의 운동에 관하여'에 담긴 중력 이론으로부터 케플러의 법칙을 유도해낸 연구를 낭독했다."
   },
   {
    "year": 1665,
@@ -2162,19 +2185,19 @@
      "description": "Royal Dutch Navy component",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Embleem_Korps_Mariniers.svg/330px-Embleem_Korps_Mariniers.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Netherlands_Marine_Corps",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "네덜란드 해병대",
+     "description_ko": "네덜란드 해군 구성 요소"
     },
     {
      "title": "Michiel de Ruyter",
      "description": "Dutch States Navy officer (1607–1676)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Bol%2C_Michiel_de_Ruyter.jpg/330px-Bol%2C_Michiel_de_Ruyter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Michiel_de_Ruyter",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미힐 더 레이테르",
+     "description_ko": "네덜란드 국가 해군 장교 (1607년~1676년)"
     }
    ],
-   "text_ko": null
+   "text_ko": "네덜란드 해병대가 미힐 더 레이테르에 의해 창설되었다."
   },
   {
    "year": 1652,
@@ -2185,19 +2208,19 @@
      "description": "First Anglo-Dutch War naval battle",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/The_royal_navy_-_a_history_from_the_earliest_times_to_the_present_%281897%29_%2814579529307%29.jpg/330px-The_royal_navy_-_a_history_from_the_earliest_times_to_the_present_%281897%29_%2814579529307%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Battle_of_Dungeness",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "던저니스 해전",
+     "description_ko": "제1차 영-네덜란드 전쟁의 해전"
     },
     {
      "title": "Commonwealth of England",
      "description": "Period of republican government, 1649–1660",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Commonwealth_of_England",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "잉글랜드 연방",
+     "description_ko": "공화정 시기, 1649년~1660년"
     }
    ],
-   "text_ko": null
+   "text_ko": "던저니스 해전에서의 패배로 잉글랜드 연방은 해군을 개혁하게 되었다."
   },
   {
    "year": 1541,
@@ -2208,35 +2231,35 @@
      "description": "English courtier",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Thomas_Culpeper",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "토머스 컬페퍼",
+     "description_ko": "잉글랜드 궁신"
     },
     {
      "title": "Francis Dereham",
      "description": "English courtier",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Francis_Dereham",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "프랜시스 더레햄",
+     "description_ko": "잉글랜드 궁신"
     },
     {
      "title": "Catherine Howard",
      "description": "Queen of England from 1540 to 1541",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Workshop_of_Hans_Holbein_the_Younger_portrait_of_a_Lady.jpg/330px-Workshop_of_Hans_Holbein_the_Younger_portrait_of_a_Lady.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Catherine_Howard",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "캐서린 하워드",
+     "description_ko": "1540년부터 1541년까지의 잉글랜드 왕비"
     },
     {
      "title": "Henry VIII",
      "description": "King of England from 1509 to 1547",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg/330px-After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Henry_VIII",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "헨리 8세",
+     "description_ko": "1509년부터 1547년까지의 잉글랜드 국왕"
     }
    ],
-   "text_ko": null
+   "text_ko": "토머스 컬페퍼와 프랜시스 더레햄이 잉글랜드의 왕비이자 헨리 8세의 아내인 캐서린 하워드와 불륜을 저지른 혐의로 처형되었다."
   },
   {
    "year": 1520,
@@ -2247,35 +2270,35 @@
      "description": "German priest, theologian and author (1483–1546)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg/330px-Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Martin_Luther",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "마르틴 루터",
+     "description_ko": "독일의 사제, 신학자이자 저술가 (1483년~1546년)"
     },
     {
      "title": "Papal bull",
      "description": "Type of decree by the Catholic pope",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Papal.bull.JPG/330px-Papal.bull.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Papal_bull",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "교황 칙서",
+     "description_ko": "가톨릭 교황의 칙령 유형"
     },
     {
      "title": "Exsurge Domine",
      "description": "1520 papal bull by Pope Leo X in response to Martin Luther's 95 Theses",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BullExurgeDomine.jpg/330px-BullExurgeDomine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Exsurge_Domine",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "엑수르게 도미네",
+     "description_ko": "마르틴 루터의 '95개 반박문'에 대응하여 교황 레오 10세가 내린 1520년 교황 칙서"
     },
     {
      "title": "Wittenberg",
      "description": "Town in Saxony-Anhalt, Germany",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Stadtkirche_Marktplatz_Schlosskirche_Wittenberg_Luftbild_2024_Toni_Klemm.jpg/330px-Stadtkirche_Marktplatz_Schlosskirche_Wittenberg_Luftbild_2024_Toni_Klemm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Wittenberg",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "비텐베르크",
+     "description_ko": "독일 작센안할트주의 도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "마르틴 루터가 비텐베르크의 엘스터 문 밖에서 교황 칙서 '엑수르게 도미네' 사본을 불태웠다."
   },
   {
    "year": 1508,
@@ -2286,51 +2309,51 @@
      "description": "Fourth & Fifth phase of the Italian Wars (1508–1516)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Italia._Cambiamenti_territoriali_%281495-1535%29.png/330px-Italia._Cambiamenti_territoriali_%281495-1535%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/War_of_the_League_of_Cambrai",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "캉브레 동맹 전쟁",
+     "description_ko": "이탈리아 전쟁의 제4차 및 제5차 단계 (1508–1516)"
     },
     {
      "title": "Pope Julius II",
      "description": "Head of the Catholic Church from 1503 to 1513",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Pope_Julius_II.jpg/330px-Pope_Julius_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Pope_Julius_II",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "율리오 2세",
+     "description_ko": "1503년부터 1513년까지의 가톨릭 교회 수장"
     },
     {
      "title": "Louis XII",
      "description": "King of France from 1498 to 1515",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ludwig_XII._von_Frankreich.jpg/330px-Ludwig_XII._von_Frankreich.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Louis_XII",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "루이 12세",
+     "description_ko": "1498년부터 1515년까지의 프랑스 국왕"
     },
     {
      "title": "Maximilian I, Holy Roman Emperor",
      "description": "Holy Roman Emperor from 1508 to 1519",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Albrecht_D%C3%BCrer_-_Portrait_of_Maximilian_I_-_Google_Art_Project.jpg/330px-Albrecht_D%C3%BCrer_-_Portrait_of_Maximilian_I_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Maximilian_I%2C_Holy_Roman_Emperor",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "막시밀리안 1세",
+     "description_ko": "1508년부터 1519년까지의 신성 로마 황제"
     },
     {
      "title": "Ferdinand II of Aragon",
      "description": "King of Aragon from 1479 to 1516",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Michel_Sittow_004.jpg/330px-Michel_Sittow_004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "페르난도 2세",
+     "description_ko": "1479년부터 1516년까지의 아라곤 국왕"
     },
     {
      "title": "Republic of Venice",
      "description": "Maritime republic in Italy (697–1797)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Variant_war_flag_of_the_Serene_Republic_of_Venice.svg/330px-Variant_war_flag_of_the_Serene_Republic_of_Venice.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "베네치아 공화국",
+     "description_ko": "이탈리아의 해상 공화국 (697–1797)"
     }
    ],
-   "text_ko": null
+   "text_ko": "베네치아에 대항하는 동맹으로서 교황 율리오 2세, 프랑스의 루이 12세, 신성 로마 황제 막시밀리안 1세, 아라곤의 페르난도 2세에 의해 캉브레 동맹이 결성되었다."
   },
   {
    "year": 1446,
@@ -2341,7 +2364,7 @@
      "description": "",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Korinth_Isthmus_es%281%29.svg/330px-Korinth_Isthmus_es%281%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Siege_of_the_Hexamilion_Wall_(1446)",
-     "title_ko": null,
+     "title_ko": "헥사밀리온 방벽 공성전 (1446년)",
      "description_ko": null
     },
     {
@@ -2349,11 +2372,11 @@
      "description": "Traditional peninsular region in Greece",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Location_map_of_Peloponnese_%28Greece%29.svg/330px-Location_map_of_Peloponnese_%28Greece%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Peloponnese",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "펠로폰네소반도",
+     "description_ko": "그리스의 전통적인 반도 지역"
     }
    ],
-   "text_ko": null
+   "text_ko": "오스만 군대가 헥사밀리온 방벽을 돌파하고 펠로폰네소를 황폐화하기 시작했다."
   },
   {
    "year": 1317,
@@ -2364,43 +2387,43 @@
      "description": "1317 Christmas celebration in Sweden",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Nyk%C3%B6pingshus_nov._2020.jpg/330px-Nyk%C3%B6pingshus_nov._2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Nyk%C3%B6ping_Banquet",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "뉘셰핑 연회",
+     "description_ko": "1317년 스웨덴의 크리스마스 축하 행사"
     },
     {
      "title": "Birger, King of Sweden",
      "description": "King of Sweden from 1290 to 1318",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Birger_of_Sweden_%281280%29_c_1322.jpg/330px-Birger_of_Sweden_%281280%29_c_1322.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Birger%2C_King_of_Sweden",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "비르예르 마그누손",
+     "description_ko": "1290년부터 1318년까지의 스웨덴 국왕"
     },
     {
      "title": "Valdemar Magnusson",
      "description": "Swedish prince (c. 1285 – 1318)",
      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Seal_of_duke_valdemar_of_finland.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
      "url": "https://en.wikipedia.org/wiki/Valdemar_Magnusson",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "발데마르 마그누손",
+     "description_ko": "스웨덴의 왕자 (약 1285년~1318년)"
     },
     {
      "title": "Erik Magnusson (duke)",
      "description": "Swedish duke (c. 1282–1318)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Eric_of_Sweden_%281282%29_seal_c_1310.jpg/330px-Eric_of_Sweden_%281282%29_seal_c_1310.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Erik_Magnusson_(duke)",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "에리크 마그누손 (공작)",
+     "description_ko": "스웨덴의 공작 (약 1282년~1318년)"
     },
     {
      "title": "Nyköping Castle",
      "description": "Medieval castle in Sweden",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Nyk%C3%B6pingshus_nov._2020.jpg/330px-Nyk%C3%B6pingshus_nov._2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Nyk%C3%B6ping_Castle",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "뉘셰핑성",
+     "description_ko": "스웨덴의 중세 성"
     }
    ],
-   "text_ko": null
+   "text_ko": "뉘셰핑 연회: 스웨덴 국왕 비르예그가 두 형제인 발데마르와 에리크 공주를 배신적으로 체포했으며, 이들은 이후 뉘셰핑성 지하 감옥에서 아사했다."
   },
   {
    "year": 1123,
@@ -2411,35 +2434,35 @@
      "description": "French Roman Catholic saint",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/ReliefRamon.jpg/330px-ReliefRamon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Raymond_of_Barbastro",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "바르바스트로의 레이몽",
+     "description_ko": "프랑스의 로마 가톨릭 성인"
     },
     {
      "title": "Sant Climent, Taüll",
      "description": "Church in Vall de Boí, Spain",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Esgl%C3%A9sia_de_Sant_Climent_de_Ta%C3%BCll_%28la_Vall_de_Bo%C3%AD%29_-_4.jpg/330px-Esgl%C3%A9sia_de_Sant_Climent_de_Ta%C3%BCll_%28la_Vall_de_Bo%C3%AD%29_-_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Sant_Climent%2C_Ta%C3%BCll",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "산트클리멘트데타울 교회",
+     "description_ko": "스페인 발데보이의 교회"
     },
     {
      "title": "Apse of Sant Climent, Taüll",
      "description": "Catalan Romanesque fresco",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%28Barcelona%29_Frescos_of_Sant_Climent_de_Ta%C3%BCll.jpg/330px-%28Barcelona%29_Frescos_of_Sant_Climent_de_Ta%C3%BCll.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Apse_of_Sant_Climent%2C_Ta%C3%BCll",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "산트클리멘트데타울 교회의 후진",
+     "description_ko": "카탈루냐 로마네스크 프레스코화"
     },
     {
      "title": "Romanesque art",
      "description": "Artistic style of Europe from 1000 AD to the 13c",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Leon_%28San_Isidoro%2C_pante%C3%B3n%29.jpg/330px-Leon_%28San_Isidoro%2C_pante%C3%B3n%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Romanesque_art",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "로마네스크 미술",
+     "description_ko": "서기 1000년부터 13세기까지 유럽의 예술 양식"
     }
    ],
-   "text_ko": null
+   "text_ko": "바르바스트로의 주교 레이몽이 산트클리멘트데타울 교회를 축성했다. 이 교회의 후진 벽화는 유럽 로마네스크 미술의 걸작으로 여겨진다."
   }
  ],
  "holidays": [
@@ -2452,11 +2475,11 @@
      "description": "",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Flag_of_Sweden.svg/330px-Flag_of_Sweden.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Flag_flying_days_in_Sweden",
-     "title_ko": null,
+     "title_ko": "스웨덴의 국기 게양일",
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "알프레드 노벨의 날 또는 노벨상의 날 (스웨덴)"
   },
   {
    "year": null,
@@ -2467,19 +2490,19 @@
      "description": "4th-century Assyrian Christians",
      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Behnam%2C_Sarah%2C_and_the_Forty_Martyrs_%28Coptic_Museum%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
      "url": "https://en.wikipedia.org/wiki/Behnam%2C_Sarah%2C_and_the_Forty_Martyrs",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "베흐남, 사라 및 40명의 순교자",
+     "description_ko": "4세기 아시리아 기독교인들"
     },
     {
      "title": "Syriac Orthodox Church",
      "description": "Oriental Orthodox Church",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Patriarchal_Emblem_of_Syriac_Orthodox_Church.svg/330px-Patriarchal_Emblem_of_Syriac_Orthodox_Church.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Syriac_Orthodox_Church",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "시리아 정교회",
+     "description_ko": "오리엔트 정교회"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n베흐남, 사라 및 40명의 순교자 (시리아 정교회)"
   },
   {
    "year": null,
@@ -2490,11 +2513,11 @@
      "description": "3rd-century Spanish saint",
      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Santa_Eulalia_de_M%C3%A9rida%2C_catedral_de_M%C3%A9rida.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
      "url": "https://en.wikipedia.org/wiki/Eulalia_of_M%C3%A9rida",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "메리다의 율랄리아",
+     "description_ko": "3세기 스페인의 성인"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n메리다의 율랄리아"
   },
   {
    "year": null,
@@ -2505,11 +2528,11 @@
      "description": "English saint and martyr",
      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Saint-polydore-plasden-and-companions.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
      "url": "https://en.wikipedia.org/wiki/Eustace_White",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "유스터스 화이트",
+     "description_ko": "잉글랜드의 성인 겸 순교자"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n유스터스 화이트"
   },
   {
    "year": null,
@@ -2520,11 +2543,11 @@
      "description": "Head of the Catholic Church from 731 to 741",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/178-7866_IMG_-_Gregorius_III_AV.png/330px-178-7866_IMG_-_Gregorius_III_AV.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Pope_Gregory_III",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "교황 그레고리오 3세",
+     "description_ko": "731년부터 741년까지 가톨릭교회의 수장"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n그레고리오 3세"
   },
   {
    "year": null,
@@ -2535,19 +2558,19 @@
      "description": "Swiss Protestant theologian (1886–1968)",
      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/06/Karl_Barth_in_1956_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
      "url": "https://en.wikipedia.org/wiki/Karl_Barth",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "카를 바르트",
+     "description_ko": "스위스의 개신교 신학자 (1886–1968)"
     },
     {
      "title": "Episcopal Church (United States)",
      "description": "Anglican denomination",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Episcopal_Shield.svg/330px-Episcopal_Shield.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Episcopal_Church_(United_States)",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미국 성공회",
+     "description_ko": "성공회 교단"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n카를 바르트 (미국 성공회)"
   },
   {
    "year": null,
@@ -2558,11 +2581,11 @@
      "description": "English Roman Catholic priest, martyr and saint",
      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Saint-polydore-plasden-and-companions.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
      "url": "https://en.wikipedia.org/wiki/Polydore_Plasden",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "폴리도르 플래즈든",
+     "description_ko": "잉글랜드의 로마 가톨릭 신부, 순교자이자 성인"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n폴리도르 플래즈든"
   },
   {
    "year": null,
@@ -2573,19 +2596,19 @@
      "description": "American Catholic priest and monk (1915–1968)",
      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/eb/TMertonStudy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
      "url": "https://en.wikipedia.org/wiki/Thomas_Merton",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "토머스 머턴",
+     "description_ko": "미국의 가톨릭 신부이자 수도사 (1915–1968)"
     },
     {
      "title": "Episcopal Church (United States)",
      "description": "Anglican denomination",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Episcopal_Shield.svg/330px-Episcopal_Shield.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Episcopal_Church_(United_States)",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미국 성공회",
+     "description_ko": "성공회 교단"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n토머스 머턴 (미국 성공회)"
   },
   {
    "year": null,
@@ -2596,11 +2619,11 @@
      "description": "Church in Loreto, Marche, Italy",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Basilica_Pontificia_della_Santa_Casa_di_Loreto.jpg/330px-Basilica_Pontificia_della_Santa_Casa_di_Loreto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Basilica_della_Santa_Casa",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "산타 카사 대성전",
+     "description_ko": "이탈리아 마르케주 로레토에 있는 교회"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n로레토 성모의 집 이전"
   },
   {
    "year": null,
@@ -2611,11 +2634,11 @@
      "description": "Day in the Eastern Orthodox liturgical calendar",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/East-Ortho-cross.svg/330px-East-Ortho-cross.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/December_10_(Eastern_Orthodox_liturgics)",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "12월 10일 (동방 정교회 전례력)",
+     "description_ko": "동방 정교회 전례력의 날"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n12월 10일 (동방 정교회 전례력)"
   },
   {
    "year": null,
@@ -2626,11 +2649,11 @@
      "description": "",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Public_holidays_in_Thailand",
-     "title_ko": null,
+     "title_ko": "태국의 공휴일",
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "헌법의 날 (태국)"
   },
   {
    "year": null,
@@ -2641,19 +2664,19 @@
      "description": "International annual celebration of human rights",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/HumanRightsLogo.svg/330px-HumanRightsLogo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Human_Rights_Day",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "인권의 날",
+     "description_ko": "매년 기념하는 국제 인권의 날"
     },
     {
      "title": "Lists of holidays",
      "description": "",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Lists_of_holidays",
-     "title_ko": null,
+     "title_ko": "공휴일 목록",
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "세계 인권의 날"
   }
  ],
  "births": [
@@ -2694,7 +2717,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "모나코의 공주 가브리엘라와 왕자 자크 (쌍둥이)"
   },
   {
    "year": 2005,
@@ -2709,7 +2732,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "이반 데미도프, 러시아의 아이스하키 선수"
   },
   {
    "year": 2001,
@@ -2724,7 +2747,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "코비 메이오, 미국의 프로 야구 선수"
   },
   {
    "year": 2000,
@@ -2739,7 +2762,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제레미 프림퐁, 네덜란드의 축구 선수"
   },
   {
    "year": 1999,
@@ -2754,7 +2777,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리스 넬슨, 잉글랜드의 축구 선수"
   },
   {
    "year": 1998,
@@ -2769,7 +2792,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "루치아 브론체티, 이탈리아의 테니스 선수"
   },
   {
    "year": 1997,
@@ -2784,7 +2807,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "빅토리야 사프초바, 우크라이나의 패럴림픽 수영 선수"
   },
   {
    "year": 1996,
@@ -2799,7 +2822,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "조 버로, 미국의 미식축구 선수"
   },
   {
    "year": 1996,
@@ -2814,7 +2837,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "강다니엘, 대한민국의 가수 겸 기업인"
   },
   {
    "year": 1995,
@@ -2829,7 +2852,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "타코 폴, 세네갈의 농구 선수"
   },
   {
    "year": 1994,
@@ -2844,7 +2867,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리처드 케나, 사모아의 럭비 리그 선수"
   },
   {
    "year": 1994,
@@ -2859,7 +2882,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마티 클링가, 핀란드의 축구 선수"
   },
   {
    "year": 1992,
@@ -2874,7 +2897,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "카를로스 로돈, 미국의 야구 선수"
   },
   {
    "year": 1992,
@@ -2889,7 +2912,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "멜리사 록스버그, 캐나다-미국의 배우"
   },
   {
    "year": 1991,
@@ -2904,7 +2927,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "키키 레인, 미국의 배우"
   },
   {
    "year": 1991,
@@ -2919,7 +2942,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에릭 리드, 미국의 미식축구 선수"
   },
   {
    "year": 1991,
@@ -2934,7 +2957,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "디온 웨이터스, 미국의 농구 선수"
   },
   {
    "year": 1990,
@@ -2949,7 +2972,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "카젠가 루아루아, 콩고-잉글랜드의 축구 선수"
   },
   {
    "year": 1990,
@@ -2964,7 +2987,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마쓰이 사키코, 일본의 가수 겸 배우"
   },
   {
    "year": 1990,
@@ -2979,7 +3002,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "윌 마이어스, 미국의 야구 선수"
   },
   {
    "year": 1990,
@@ -2994,7 +3017,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "테야나 테일러, 미국의 가수, 송라이터, 안무가 겸 배우"
   },
   {
    "year": 1990,
@@ -3009,7 +3032,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "도미자와 쇼야, 일본의 모터사이클 선수 (2010년 사망)"
   },
   {
    "year": 1989,
@@ -3024,7 +3047,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마리옹 마레샬르펜, 프랑스의 정치인"
   },
   {
    "year": 1989,
@@ -3039,7 +3062,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "톰 섹스턴, 호주-아일랜드의 럭비 선수"
   },
   {
    "year": 1988,
@@ -3054,7 +3077,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "윌프리드 보니, 코트디부아르의 축구 선수"
   },
   {
    "year": 1988,
@@ -3069,7 +3092,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "네벤 수보티치, 세르비아의 축구 선수"
   },
   {
    "year": 1987,
@@ -3084,7 +3107,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "곤살로 이과인, 프랑스-아르헨티나의 축구 선수"
   },
   {
    "year": 1986,
@@ -3099,7 +3122,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "칼릴 벨, 미국의 미식축구 선수"
   },
   {
    "year": 1985,
@@ -3114,7 +3137,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "찰리 애덤, 스코틀랜드의 축구 선수"
   },
   {
    "year": 1985,
@@ -3129,7 +3152,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로만 체르벤카, 체코의 아이스하키 선수"
   },
   {
    "year": 1985,
@@ -3144,7 +3167,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "맷 포테, 미국의 미식축구 선수"
   },
   {
    "year": 1985,
@@ -3159,7 +3182,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "트레조르 음푸투, 콩고의 축구 선수"
   },
   {
    "year": 1985,
@@ -3174,7 +3197,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "레이븐 시몬, 미국의 배우, 가수 겸 댄서"
   },
   {
    "year": 1985,
@@ -3189,7 +3212,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "레꽁빈, 베트남의 축구 선수"
   },
   {
    "year": 1984,
@@ -3204,7 +3227,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "JTG, 미국의 레슬링 선수"
   },
   {
    "year": 1983,
@@ -3219,7 +3242,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "패트릭 플루거, 미국의 배우"
   },
   {
    "year": 1983,
@@ -3234,7 +3257,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "자비에 사무엘, 호주의 배우"
   },
   {
    "year": 1982,
@@ -3249,7 +3272,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "클라우디아 호프만, 독일의 단거리 육상 선수"
   },
   {
    "year": 1982,
@@ -3272,7 +3295,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "술탄 쾨센, 터키의 농부이자 생존해 있는 최장신 인물"
   },
   {
    "year": 1981,
@@ -3287,7 +3310,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "타우피크 바티사, 싱가포르의 가수"
   },
   {
    "year": 1981,
@@ -3302,7 +3325,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "르네 부르크, 캐나다의 아이스하키 선수"
   },
   {
    "year": 1981,
@@ -3317,7 +3340,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "파비우 호쳄박, 브라질의 축구 선수"
   },
   {
    "year": 1980,
@@ -3332,7 +3355,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "장영주, 미국의 바이올리니스트"
   },
   {
    "year": 1979,
@@ -3347,7 +3370,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "맷 벤틀리, 미국의 레슬링 선수"
   },
   {
    "year": 1979,
@@ -3362,7 +3385,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "이언 브런슈와일러, 잉글랜드의 크리켓 선수"
   },
   {
    "year": 1979,
@@ -3377,7 +3400,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "양지핑, 중국의 리커브 양궁 선수"
   },
   {
    "year": 1978,
@@ -3392,7 +3415,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "안나 예시엔, 폴란드의 허들 선수"
   },
   {
    "year": 1978,
@@ -3407,7 +3430,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "서머 피닉스, 미국의 배우"
   },
   {
    "year": 1976,
@@ -3422,7 +3445,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "셰인 번, 잉글랜드의 모터사이클 선수"
   },
   {
    "year": 1975,
@@ -3437,7 +3460,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스티브 브래들리, 미국의 레슬링 선수 (2008년 사망)"
   },
   {
    "year": 1975,
@@ -3452,7 +3475,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "엠마누엘 슈리키, 캐나다의 배우"
   },
   {
    "year": 1975,
@@ -3467,7 +3490,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "요시프 스코코, 호주의 축구 선수"
   },
   {
    "year": 1974,
@@ -3482,7 +3505,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "멕 화이트, 미국의 드러머"
   },
   {
    "year": 1973,
@@ -3497,7 +3520,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "러스 라루, 미국의 농구 선수 겸 감독"
   },
   {
    "year": 1973,
@@ -3512,7 +3535,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "가브리엘라 스파니크, 베네수엘라의 배우"
   },
   {
    "year": 1972,
@@ -3527,7 +3550,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "도너번 프랑켄라이터, 미국의 서퍼, 싱어송라이터 겸 기타리스트"
   },
   {
    "year": 1972,
@@ -3542,7 +3565,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "브라이언 몰코, 영국-벨기에의 싱어송라이터"
   },
   {
    "year": 1970,
@@ -3557,7 +3580,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "케빈 샤프, 미국의 싱어송라이터 (2014년 사망)"
   },
   {
    "year": 1970,
@@ -3572,7 +3595,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "브라이언트 스티스, 미국의 농구 선수 겸 코치"
   },
   {
    "year": 1969,
@@ -3587,7 +3610,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "대런 베리, 호주의 크리켓 선수 겸 코치"
   },
   {
    "year": 1969,
@@ -3602,7 +3625,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "롭 블레이크, 캐나다의 아이스하키 선수 겸 임원"
   },
   {
    "year": 1968,
@@ -3617,7 +3640,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "오기노메 요코, 일본의 가수, 배우 겸 성우"
   },
   {
    "year": 1966,
@@ -3632,7 +3655,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "라인 아하스, 에스토니아의 지리학자 겸 대학 교수"
   },
   {
    "year": 1966,
@@ -3647,7 +3670,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로빈 브룩, 뉴질랜드의 럭비 선수"
   },
   {
    "year": 1966,
@@ -3662,7 +3685,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "멜 로하스, 도미니카 공화국의 야구 선수"
   },
   {
    "year": 1966,
@@ -3677,7 +3700,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "페넬로페 트렁크, 미국의 작가"
   },
   {
    "year": 1965,
@@ -3692,7 +3715,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "그레그 지랄도, 미국의 변호사, 코미디언, 배우 겸 시나리오 작가 (2010년 사망)"
   },
   {
    "year": 1965,
@@ -3707,7 +3730,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "J 마스키스, 미국의 싱어송라이터 겸 기타리스트"
   },
   {
    "year": 1965,
@@ -3722,7 +3745,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스테파니 모르겐슈테른, 스위스-캐나다의 배우, 제작자 겸 시나리오 작가"
   },
   {
    "year": 1964,
@@ -3737,7 +3760,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스티븐 빌링턴, 잉글랜드의 배우"
   },
   {
    "year": 1964,
@@ -3760,7 +3783,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스테프 블록, 네덜란드의 은행가이자 정치인이며 네덜란드 내무장관"
   },
   {
    "year": 1964,
@@ -3775,7 +3798,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "바비 플레이, 미국의 요리사 겸 저술가"
   },
   {
    "year": 1964,
@@ -3790,7 +3813,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에디트 곤살레스, 멕시코의 배우 (2019년 사망)"
   },
   {
    "year": 1963,
@@ -3805,7 +3828,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "자항기르 칸, 파키스탄의 스쿼시 선수"
   },
   {
    "year": 1962,
@@ -3820,7 +3843,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "라카트 알리예프, 카자흐스탄의 정치인 겸 외교관 (2015년 사망)"
   },
   {
    "year": 1962,
@@ -3835,7 +3858,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "존 더볼프, 네덜란드의 축구 선수 겸 감독"
   },
   {
    "year": 1961,
@@ -3850,7 +3873,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마크 매코이, 캐나다의 허들 선수 겸 단거리 육상 선수"
   },
   {
    "year": 1961,
@@ -3865,7 +3888,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "니아 피플스, 미국의 가수 겸 배우"
   },
   {
    "year": 1960,
@@ -3880,7 +3903,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "케네스 브래너, 영국의 배우, 감독, 제작자 겸 시나리오 작가"
   },
   {
    "year": 1960,
@@ -3895,7 +3918,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "사토 고이치, 일본의 배우"
   },
   {
    "year": 1959,
@@ -3910,7 +3933,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마크 어기어, 미국의 농구 선수 겸 코치"
   },
   {
    "year": 1959,
@@ -3925,7 +3948,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "우디 알로니, 미국-이스라엘의 감독 겸 작가"
   },
   {
    "year": 1959,
@@ -3940,7 +3963,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "케빈 애시, 잉글랜드의 언론인 겸 작가 (2013년 사망)"
   },
   {
    "year": 1959,
@@ -3955,7 +3978,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "볼프 호프만, 독일의 기타리스트"
   },
   {
    "year": 1958,
@@ -3970,7 +3993,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "코르넬리아 푼케, 독일-미국의 작가"
   },
   {
    "year": 1958,
@@ -3985,7 +4008,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "캐스린 스톳, 잉글랜드의 피아니스트 겸 대학 교수"
   },
   {
    "year": 1957,
@@ -4000,7 +4023,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마이클 클락 던칸, 미국의 배우 (2012년 사망)"
   },
   {
    "year": 1957,
@@ -4015,7 +4038,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "폴 하드캐슬, 잉글랜드의 작곡가 겸 음반 제작자"
   },
   {
    "year": 1957,
@@ -4030,7 +4053,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "프렘 라왓, 인도-미국의 영적 지도자 겸 교육자"
   },
   {
    "year": 1956,
@@ -4053,7 +4076,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로드 블라고예비치, 미국의 변호사 겸 정치인이자 제40대 일리노이주 지사"
   },
   {
    "year": 1956,
@@ -4068,7 +4091,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로베르토 카시넬리, 이탈리아의 변호사 겸 정치인"
   },
   {
    "year": 1956,
@@ -4083,7 +4106,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "얀 반데이크, 네덜란드의 축구 선수 겸 감독"
   },
   {
    "year": 1954,
@@ -4098,7 +4121,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "유딘 바리토, 바베이도스의 경제학자 겸 대학 교수"
   },
   {
    "year": 1954,
@@ -4113,7 +4136,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "프라이스 콥, 미국의 카레이서 겸 감독"
   },
   {
    "year": 1954,
@@ -4894,7 +4917,7 @@
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Prime_Minister_of_Jamaica_emblem.svg/330px-Prime_Minister_of_Jamaica_emblem.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Jamaica",
      "title_ko": null,
-     "description_ko": null
+     "description_ko": "정부 수반"
     }
    ],
    "text_ko": null
@@ -5499,7 +5522,7 @@
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/P%C3%A9ter_Magyar_at_EC%2C_May_2026_03_%28cropped%29.jpg/330px-P%C3%A9ter_Magyar_at_EC%2C_May_2026_03_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Hungary",
      "title_ko": null,
-     "description_ko": null
+     "description_ko": "정부 수반"
     }
    ],
    "text_ko": null
@@ -6120,7 +6143,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "진나라의 황제, 후주 (604년 사망)"
   }
  ],
  "deaths": [
@@ -6137,7 +6160,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 스탠드업 코미디언이자 성우, 제프리 가시아 (1975년 출생)"
   },
   {
    "year": 2024,
@@ -6152,7 +6175,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 야구 선수이자 스포츠 캐스터, 록키 콜라비토 (1933년 출생)"
   },
   {
    "year": 2024,
@@ -6167,7 +6190,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 배우, 마이클 콜 (1940년 출생)"
   },
   {
    "year": 2024,
@@ -6182,7 +6205,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 멘탈리스트, 크레스킨 (1935년 출생)"
   },
   {
    "year": 2024,
@@ -6221,7 +6244,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "인도의 정치인이자 정치가, 외무부 장관, 제10대 카르나타카주 수석장관, 제19대 마하라슈트라주 주지사, S. M. 크리슈나 (1932년 출생)"
   },
   {
    "year": 2023,
@@ -6244,7 +6267,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 정치인, 제54대 켄터키주 지사, 줄리안 캐럴 (1931년 출생)"
   },
   {
    "year": 2021,
@@ -6267,7 +6290,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 음악가(몽키즈), 송라이터, 배우, 프로듀서, 소설가, 마이클 네스미스 (1942년 출생)"
   },
   {
    "year": 2020,
@@ -6282,7 +6305,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 배우이자 레슬링 선수, 토미 \"타이니\" 리스터 주니어 (1958년 출생)"
   },
   {
    "year": 2020,
@@ -6297,7 +6320,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "레바논계 브라질의 금융인, 조제 사프라 (1938년 출생)"
   },
   {
    "year": 2020,
@@ -6312,7 +6335,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 배우, 캐럴 서턴 (1944년 출생)"
   },
   {
    "year": 2020,
@@ -6327,7 +6350,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "잉글랜드의 배우, 바바라 윈저 (1937년 출생)"
   },
   {
    "year": 2019,
@@ -6342,7 +6365,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 배우, 필립 매키언 (1964년 출생)"
   },
   {
    "year": 2019,
@@ -6357,7 +6380,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 작곡가이자 음악가, 거숀 킹슬리 (1922년 출생)"
   },
   {
    "year": 2019,
@@ -6372,7 +6395,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 화가, 에밀리 메이슨 (1932년 출생)"
   },
   {
    "year": 2017,
@@ -6387,7 +6410,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 영화감독, 브루스 브라운 (1937년 출생)"
   },
   {
    "year": 2017,
@@ -6402,7 +6425,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 홍보 전문가, 맥스 클리퍼드 (1943년 출생)"
   },
   {
    "year": 2017,
@@ -6417,7 +6440,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 인터넷 방송인, 찰스 M. 그린 주니어 (1950년 출생)"
   },
   {
    "year": 2017,
@@ -6432,7 +6455,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 성직자, 커티스 W. 해리스 (1924년 출생)"
   },
   {
    "year": 2015,
@@ -6447,7 +6470,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 경주 자동차 드라이버이자 사업가, 론 부샤르 (1948년 출생)"
   },
   {
    "year": 2015,
@@ -6462,7 +6485,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "캐나다의 감독이자 프로듀서, 드니 에루 (1940년 출생)"
   },
   {
    "year": 2015,
@@ -6477,7 +6500,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "온두라스의 축구 선수, 아놀드 페랄타 (1989년 출생)"
   },
   {
    "year": 2015,
@@ -6492,7 +6515,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 농구 선수이자 코치, 돌프 셰이스 (1928년 출생)"
   },
   {
    "year": 2014,
@@ -6507,7 +6530,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "독일의 작가이자 홍보 전문가, 랄프 조르다노 (1923년 출생)"
   },
   {
    "year": 2014,
@@ -6530,7 +6553,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 외교관, 제19대 주파키스탄 미국 대사, 로버트 B. 오클리 (1931년 출생)"
   },
   {
    "year": 2014,
@@ -6545,7 +6568,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "캐나다의 아이스하키 선수, 밥 솔린거 (1925년 출생)"
   },
   {
    "year": 2014,
@@ -6560,7 +6583,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 언론인이이자 정치인, 주디 바 토핀카 (1944년 출생)"
   },
   {
    "year": 2014,
@@ -6575,7 +6598,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "네덜란드의 자전거 경기 선수, 헤라르트 비아넨 (1944년 출생)"
   },
   {
    "year": 2013,
@@ -6590,7 +6613,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국계 호주의 감독, 프로듀서, 시나리오 작가, 앨런 콜먼 (1936년 출생)"
   },
   {
    "year": 2013,
@@ -6605,7 +6628,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 기타리스트이자 작곡가, 짐 홀 (1930년 출생)"
   },
   {
    "year": 2013,
@@ -6620,7 +6643,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 야구 선수이자 코치, 돈 룬드 (1923년 출생)"
   },
   {
    "year": 2013,
@@ -6643,7 +6666,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "인도의 정치인이자 마이소르의 명예 마하라자, 스리칸타 와디야르 (1946년 출생)"
   },
   {
    "year": 2012,
@@ -6666,7 +6689,7 @@
      "description_ko": "국가원수"
     }
    ],
-   "text_ko": null
+   "text_ko": "방글라데시의 학자이자 정치인, 제13대 방글라데시 대통령, 이야주딘 아메드 (1931년 출생)"
   },
   {
    "year": 2012,
@@ -6681,7 +6704,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스페인의 변호사 및 정치인, 안토니오 쿠비요 (1930년 출생)"
   },
   {
    "year": 2012,
@@ -6696,7 +6719,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 패션 디자이너, 토미 로버츠 (1942년 출생)"
   },
   {
    "year": 2010,
@@ -6719,7 +6742,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 화학자이자 학자, 노벨상 수상자, 존 펜 (1917년 출생)"
   },
   {
    "year": 2010,
@@ -6734,7 +6757,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "아르메니아계 미국의 감독, 프로듀서, 시나리오 작가, J. 마이클 하고피안 (1913년 출생)"
   },
   {
    "year": 2010,
@@ -6749,7 +6772,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 경주마 조교사 및 사육사, 매켄지 밀러 (1921년 출생)"
   },
   {
    "year": 2009,
@@ -6764,7 +6787,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "러시아의 군인이자 물리학자, 블라디미르 테플랴코프 (1925년 출생)"
   },
   {
    "year": 2007,
@@ -6787,7 +6810,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "튀르키예의 사업가, 바코 창립자, 비탈리 하코 (1913년 출생)"
   },
   {
    "year": 2006,
@@ -6802,7 +6825,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국계 미국의 작가이자 교육자, 올리비아 쿨리지 (1908년 출생)"
   },
   {
    "year": 2006,
@@ -6825,7 +6848,7 @@
      "description_ko": "국가원수이자 정부수반"
     }
    ],
-   "text_ko": null
+   "text_ko": "칠레의 장군이자 독재자, 제30대 칠레 대통령, 아우구스토 피노체트 (1915년 출생)"
   },
   {
    "year": 2005,
@@ -6840,7 +6863,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 배우, 메리 잭슨 (1910년 출생)"
   },
   {
    "year": 2005,
@@ -6855,7 +6878,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 시인, 학자, 정치인, 유진 매카시 (1916년 출생)"
   },
   {
    "year": 2005,
@@ -6870,7 +6893,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 코미디언, 배우, 프로듀서, 시나리오 작가, 리처드 프라이어 (1940년 출생)"
   },
   {
    "year": 2004,
@@ -6885,7 +6908,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 언론인이자 작가, 게리 웹 (1955년 출생)"
   },
   {
    "year": 2003,
@@ -6900,7 +6923,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "아일랜드의 배우이자 감독, 숀 매클로리 (1924년 출생)"
   },
   {
    "year": 2002,
@@ -6915,7 +6938,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스웨덴의 언론인이이자 정치인, 안드레스 쿵 (1945년 출생)"
   },
   {
    "year": 2002,
@@ -6930,7 +6953,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스코틀랜드의 배우, 감독, 프로듀서, 이언 맥노턴 (1925년 출생)"
   },
   {
    "year": 2001,
@@ -6945,7 +6968,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "인도의 배우, 가수, 프로듀서, 아쇼크 쿠마르 (1911년 출생)"
   },
   {
    "year": 2000,
@@ -6960,7 +6983,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 배우, 마리 윈저 (1919년 출생)"
   },
   {
    "year": 1999,
@@ -6975,7 +6998,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "캐나다의 싱어송라이터, 베이스 연주자, 프로듀서, 릭 단코 (1943년 출생)"
   },
   {
    "year": 1999,
@@ -6998,7 +7021,7 @@
      "description_ko": "국가원수"
     }
    ],
-   "text_ko": null
+   "text_ko": "크로아티아의 장군이자 정치인, 제1대 크로아티아 대통령, 프라뇨 투지만 (1922년 출생)"
   },
   {
    "year": 1999,
@@ -7013,7 +7036,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스페인계 아메리카 역사를 연구한 미국의 역사학자, 우드로 보라 (1912년 출생)"
   },
   {
    "year": 1996,
@@ -7028,7 +7051,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 싱어송라이터, 기타리스트, 배우, 페론 영 (1932년 출생)"
   },
   {
    "year": 1995,
@@ -7043,7 +7066,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 래퍼, 대런 로빈슨 (1967년 출생)"
   },
   {
    "year": 1994,
@@ -7066,7 +7089,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 변호사 및 정치인, 교육부 장관, 키스 조셉 (1918년 출생)"
   },
   {
    "year": 1994,
@@ -7081,7 +7104,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "캐나다계 미국의 단거리 육상 선수, 알렉스 윌슨 (1905년 출생)"
   },
   {
    "year": 1993,
@@ -7096,7 +7119,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 소프라노 가수, 앨리스 툴리 (1902년 출생)"
   },
   {
    "year": 1992,
@@ -7111,7 +7134,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 테니스 선수이자 스포츠 캐스터, 댄 마스켈 (1908년 출생)"
   },
   {
    "year": 1991,
@@ -7126,7 +7149,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "오스트리아계 미국의 화가이자 학자, 그레타 켐프턴 (1901년 출생)"
   },
   {
    "year": 1990,
@@ -7149,7 +7172,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 사업가, 옥시덴탈 페트롤륨 창립자, 아르망 해머 (1898년 출생)"
   },
   {
    "year": 1988,
@@ -7164,7 +7187,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 배우, 리처드 S. 카스텔라노 (1933년 출생)"
   },
   {
    "year": 1988,
@@ -7179,7 +7202,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 크리켓 선수이자 코치, 조니 로런스 (1911년 출생)"
   },
   {
    "year": 1988,
@@ -7194,7 +7217,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 자선가이자 활동가, 도로시 데 로스차일드 (1895년 출생)"
   },
   {
    "year": 1987,
@@ -7209,7 +7232,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리투아니아계 미국의 바이올리니스트이자 교육자, 야샤 하이페츠 (1901년 출생)"
   },
   {
    "year": 1982,
@@ -7224,7 +7247,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 배우이자 시나리오 작가, 프리먼 고스든 (1899년 출생)"
   },
   {
    "year": 1979,
@@ -7239,7 +7262,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 배우, 앤 드보락 (1911년 출생)"
   },
   {
    "year": 1978,
@@ -7254,7 +7277,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 감독, 프로듀서, 시나리오 작가, 에드 우드 (1924년 출생)"
   },
   {
    "year": 1977,
@@ -7269,7 +7292,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 농구 선수이자 코치, 아돌프 럽 (1901년 출생)"
   },
   {
    "year": 1974,
@@ -7284,7 +7307,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "일본의 장군, 쇼지 도시나리 (1890년 출생)"
   },
   {
    "year": 1973,
@@ -7299,7 +7322,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "독일계 미국의 미생물학자이자 학자, 울프 V. 비시니악 (1922년 출생)"
   },
   {
    "year": 1972,
@@ -7314,7 +7337,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 시인, 평론가, 학자, 마크 밴 도런 (1894년 출생)"
   },
   {
    "year": 1970,
@@ -7329,7 +7352,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "중국의 정치인이자 혁명가, 천치유 (1892년 출생)"
   },
   {
    "year": 1968,
@@ -7340,11 +7363,11 @@
      "description": "Swiss Protestant theologian (1886–1968)",
      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/06/Karl_Barth_in_1956_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
      "url": "https://en.wikipedia.org/wiki/Karl_Barth",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "카를 바르트",
+     "description_ko": "스위스의 개신교 신학자 (1886–1968)"
     }
    ],
-   "text_ko": null
+   "text_ko": "스위스의 신학자이자 작가, 카를 바르트 (1886년 출생)"
   },
   {
    "year": 1968,
@@ -7359,7 +7382,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "북아일랜드의 변호사 및 정치인, 조지 포레스트 (1921년 출생)"
   },
   {
    "year": 1968,
@@ -7370,11 +7393,11 @@
      "description": "American Catholic priest and monk (1915–1968)",
      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/eb/TMertonStudy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
      "url": "https://en.wikipedia.org/wiki/Thomas_Merton",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "토머스 머턴",
+     "description_ko": "미국의 가톨릭 신부이자 수도사 (1915–1968)"
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 수도사이자 작가, 토머스 머턴 (1915년 출생)"
   },
   {
    "year": 1967,
@@ -7389,7 +7412,7 @@
      "description_ko": "미국의 가수이자 작곡가 (1941년~1967년)"
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 싱어송라이터이자 프로듀서, 오티스 레딩 (1941년 출생)"
   },
   {
    "year": 1963,
@@ -7404,7 +7427,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "인도의 역사학자이자 외교관, K. M. 파니카르 (1894년 출생)"
   },
   {
    "year": 1958,
@@ -7419,7 +7442,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 경주마 사육사, 목장주, 자선가, 아돌포 카마리요 (1864년 출생)"
   },
   {
    "year": 1957,
@@ -7434,7 +7457,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "그리스의 장군, 나폴레온 제르바스 (1891년 출생)"
   },
   {
    "year": 1956,
@@ -7449,7 +7472,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "러시아계 이스라엘의 시인이자 번역가, 다비드 시모니 (1891년 출생)"
   },
   {
    "year": 1953,
@@ -7464,7 +7487,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "인도계 영국의 학자이자 번역가, 압둘라 유수프 알리 (1872년 출생)"
   },
   {
    "year": 1951,
@@ -7479,7 +7502,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 작가이자 극작가, 알저넌 블랙우드 (1869년 출생)"
   },
   {
    "year": 1948,
@@ -7494,7 +7517,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "대한민국의 언론인, 시인, 화가, 나혜석 (1896년 출생)"
   },
   {
    "year": 1946,
@@ -7509,7 +7532,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 야구 선수, 감독, 스포츠 캐스터, 월터 존슨 (1887년 출생)"
   },
   {
    "year": 1946,
@@ -7524,7 +7547,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 신문 기자이자 단편 소설 작가, 데이먼 러런 (1884년 출생)"
   },
   {
    "year": 1945,
@@ -7539,7 +7562,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "독일의 대위, 테오도어 다네커 (1913년 출생)"
   },
   {
    "year": 1944,
@@ -7562,7 +7585,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 대위, 빅토리아 십자훈장 수훈자, 존 브런트 (1922년 출생)"
   },
   {
    "year": 1941,
@@ -7577,7 +7600,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 대위이자 조종사, 콜린 켈리 (1915년 출생)"
   },
   {
    "year": 1939,
@@ -7592,7 +7615,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 체조 선수이자 철인 3종 경기 선수, 존 그립 (1879년 출생)"
   },
   {
    "year": 1936,
@@ -7607,7 +7630,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 크리켓 선수, 바비 아벨 (1857년 출생)"
   },
   {
    "year": 1936,
@@ -7630,7 +7653,7 @@
      "description_ko": "1895년 알프레드 노벨이 제정한 상"
     }
    ],
-   "text_ko": null
+   "text_ko": "이탈리아의 극작가, 소설가, 시인, 노벨상 수상자, 루이지 피란델로 (1867년 출생)"
   },
   {
    "year": 1932,
@@ -7653,7 +7676,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "호주의 정치인, 제16대 뉴사우스웨일스주 수석장관, 조셉 카러더스 (1857년 출생)"
   },
   {
    "year": 1929,
@@ -7668,7 +7691,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 출판사이자 시인, 해리 크로스비 (1898년 출생)"
   },
   {
    "year": 1928,
@@ -7683,7 +7706,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스코틀랜드의 건축가이자 화가, 찰스 레니 매킨토시 (1868년 출생)"
   },
   {
    "year": 1926,
@@ -7703,10 +7726,10 @@
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Coat_of_arms_of_Serbia.svg/330px-Coat_of_arms_of_Serbia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Serbia",
      "title_ko": null,
-     "description_ko": null
+     "description_ko": "정부 수반"
     }
    ],
-   "text_ko": null
+   "text_ko": "세르비아의 정치인, 제46대 세르비아 총리, 니콜라 파시치 (1845년 출생)"
   },
   {
    "year": 1922,
@@ -7721,7 +7744,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 기상학자이자 작가, 클레멘트 린들리 래지 (1852년 출생)"
   },
   {
    "year": 1920,
@@ -7744,7 +7767,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 사업가, 닷지 공동 창립자, 호레이스 엘긴 닷지 (1868년 출생)"
   },
   {
    "year": 1917,
@@ -7764,10 +7787,10 @@
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg/330px-Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
      "title_ko": null,
-     "description_ko": null
+     "description_ko": "정부 수반"
     }
    ],
-   "text_ko": null
+   "text_ko": "영국계 캐나다의 언론인이이자 정치인, 제5대 캐나다 총리, 매켄지 보웰 (1823년 출생)"
   },
   {
    "year": 1911,
@@ -7782,7 +7805,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 식물학자이자 탐험가, 조셉 돌턴 후커 (1817년 출생)"
   },
   {
    "year": 1909,
@@ -7805,7 +7828,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미국의 부족장(오글라 족), 레드 클라우드 (1822년 출생)"
   },
   {
    "year": 1896,
@@ -7836,7 +7859,7 @@
      "description_ko": "1895년 알프레드 노벨이 제정한 상"
     }
    ],
-   "text_ko": null
+   "text_ko": "스웨덴의 화학자이자 엔지니어, 다이너마이트 발명가 및 노벨상 창설자, 알프레드 노벨 (1833년 출생)"
   },
   {
    "year": 1867,
@@ -7851,7 +7874,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "일본의 무사 및 정치인, 사카모토 료마 (1836년 출생)"
   },
   {
    "year": 1865,
@@ -7866,7 +7889,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "벨기에의 국왕, 레오폴드 1세 (1790년 출생)"
   },
   {
    "year": 1850,
@@ -7881,7 +7904,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "폴란드의 장군이자 물리학자, 유제프 벰 (1794년 출생)"
   },
   {
    "year": 1850,
@@ -7896,7 +7919,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "프랑스의 광물학자이자 지질학자, 프랑수아 퓔피스 뵈당 (1787년 출생)"
   },
   {
    "year": 1831,
@@ -7911,7 +7934,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "독일의 물리학자이자 학자, 토마스 요한 제베크 (1770년 출생)"
   },
   {
    "year": 1791,
@@ -7926,7 +7949,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "폴란드의 종교 지도자, 야코프 프랑크 (1726년 출생)"
   },
   {
    "year": 1736,
@@ -7941,7 +7964,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "포르투갈의 군인이자 정치인, 안토니우 마누엘 드 빌레나 (1663년 출생)"
   },
   {
    "year": 1665,
@@ -7956,7 +7979,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "이탈리아의 오르가니스트, 바이올리니스트, 작곡가, 타르퀴니오 메룰라 (1594년 출생)"
   },
   {
    "year": 1626,
@@ -7971,7 +7994,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 수학자이자 학자, 에드먼드 건터 (1581년 출생)"
   },
   {
    "year": 1618,
@@ -7986,7 +8009,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "이탈리아의 작곡가이자 교육자, 줄리오 카치니 (1551년 출생)"
   },
   {
    "year": 1561,
@@ -8001,7 +8024,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "독일의 신학자이자 작가, 카스파르 슈벵크펠트"
   },
   {
    "year": 1541,
@@ -8012,11 +8035,11 @@
      "description": "English courtier",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Thomas_Culpeper",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "토머스 컬페퍼",
+     "description_ko": "잉글랜드 궁신"
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 궁신, 토머스 컬페퍼 (1514년 출생)"
   },
   {
    "year": 1541,
@@ -8027,11 +8050,11 @@
      "description": "English courtier",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Francis_Dereham",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "프랜시스 더레햄",
+     "description_ko": "잉글랜드 궁신"
     }
    ],
-   "text_ko": null
+   "text_ko": "영국의 궁신, 프랜시스 디어햄 (1513년경 출생)"
   },
   {
    "year": 1508,
@@ -8046,7 +8069,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로렌 공작, 르네 2세 (1451년 출생)"
   },
   {
    "year": 1475,
@@ -8061,7 +8084,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "이탈리아의 화가, 파올로 우첼로 (1397년 출생)"
   },
   {
    "year": 1454,
@@ -8076,7 +8099,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "시리아 정교회 안티오크 총대주교, 이그나티우스 베남 하들로요"
   },
   {
    "year": 1310,
@@ -8091,7 +8114,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "바이에른 공작, 슈테판 1세 (1271년 출생)"
   },
   {
    "year": 1113,
@@ -8106,7 +8129,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "알레포의 통치자 레드반"
   },
   {
    "year": 1081,
@@ -8129,7 +8152,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "폐위된 비잔티움 제국의 황제 니케포로스 3세 보타네이아테스 (1002년경 출생)"
   },
   {
    "year": 1041,
@@ -8144,7 +8167,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "비잔티움 제국의 황제 파플라고니아의 미카엘 4세 (1010년 출생)"
   },
   {
    "year": 990,
@@ -8167,7 +8190,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "위트레흐트의 주교 폴크마르"
   },
   {
    "year": 949,
@@ -8182,7 +8205,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "슈바벤 공작 헤르만 1세"
   },
   {
    "year": 925,
@@ -8205,7 +8228,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "팜플로나의 국왕 산초 1세"
   }
  ]
 }
