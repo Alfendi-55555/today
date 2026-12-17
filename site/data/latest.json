@@ -1,14 +1,14 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T05:41:32Z",
+ "generated_at": "2026-12-17T09:24:41Z",
  "source": "Wikipedia (en) — On this day",
  "translation": {
   "models": [
    "gemini-2.5-flash"
   ],
-  "translated": 639,
+  "translated": 879,
   "total": 879,
-  "complete": false
+  "complete": true
  },
  "selected": [
   {
@@ -1163,8 +1163,8 @@
      "description": "Main airport serving Rome, Italy",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rome_Fiumicino_Leonardo_da_Vinci_International_Airport%2C_Aeroporto_internazionale_di_Roma-Fiumicino_%22Leonardo_da_Vinci%22.jpg/330px-Rome_Fiumicino_Leonardo_da_Vinci_International_Airport%2C_Aeroporto_internazionale_di_Roma-Fiumicino_%22Leonardo_da_Vinci%22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Rome_Fiumicino_Airport",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "로마 피우미치노 공항",
+     "description_ko": "이탈리아 로마를 담당하는 주요 공항"
     }
    ],
    "text_ko": "로마의 레오나르도 다 빈치-피우미치노 공항에서 팔레스타인 테러리스트들의 공격으로 30명의 승객이 사망했다."
@@ -1190,7 +1190,7 @@
      "description_ko": "폴란드 포메라니아주의 도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "폴란드 시위: 그디니아에서 군인들이 열차에서 내리는 노동자들에게 발포하여 수십 명이 사망했다."
   },
   {
    "year": 1969,
@@ -1201,19 +1201,19 @@
      "description": "U.S. Air Force study of UFOs (1952–1969)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Project_Blue_Book%2C_complete_status_reports.pdf/page1-330px-Project_Blue_Book%2C_complete_status_reports.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Project_Blue_Book",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "블루북 계획",
+     "description_ko": "미국 공군의 UFO 연구 (1952년~1969년)"
     },
     {
      "title": "Unidentified flying object",
      "description": "Apparent unusual observation in the sky",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm/330px-Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm.jpg",
      "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미확인비행물체",
+     "description_ko": "하늘에서 목격된 설명하기 힘든 현상"
     }
    ],
-   "text_ko": null
+   "text_ko": "블루북 계획: 미국 공군이 미확인비행물체(UFO) 연구를 종료했다."
   },
   {
    "year": 1967,
@@ -1232,8 +1232,8 @@
      "description": "Head of government",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Coat_of_arms_of_the_Commonwealth_of_Australia.svg/330px-Coat_of_arms_of_the_Commonwealth_of_Australia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Australia",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "오스트레일리아의 총리",
+     "description_ko": "정부 수반"
     },
     {
      "title": "Disappearance of Harold Holt",
@@ -1252,7 +1252,7 @@
      "description_ko": "오스트레일리아 빅토리아주 멜버른의 교외 지역"
     }
    ],
-   "text_ko": null
+   "text_ko": "오스트레일리아의 총리 해럴드 홀트가 빅토리아주 포트시 인근에서 수영하다 실종되어 익사한 것으로 추정되었다."
   },
   {
    "year": 1961,
@@ -1263,19 +1263,19 @@
      "description": "1961 fire disaster in Brazil",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Niter%C3%B3i_circus_fire",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "니테로이 서커스 화재",
+     "description_ko": "1961년 브라질 화재 참사"
     },
     {
      "title": "Niterói",
      "description": "Municipality in Rio de Janeiro, Brazil",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Museu_de_Arte_Contempor%C3%A2nea_by_Diego_Baravelli.jpg/330px-Museu_de_Arte_Contempor%C3%A2nea_by_Diego_Baravelli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Niter%C3%B3i",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "니테로이",
+     "description_ko": "브라질 리우데자네이루주의 지방 자치체"
     }
    ],
-   "text_ko": null
+   "text_ko": "니테로이 서커스 화재: 브라질 리우데자네이루주 니테로이시에서 그랑 서커스 노르테아메리카노의 공연 중 화재가 발생해 500명 이상이 사망했다."
   },
   {
    "year": 1960,
@@ -1286,35 +1286,35 @@
      "description": "Emperor of Ethiopia from 1930 to 1974",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Haile_Selassie_in_full_dress_%283x4_cropped%29.jpg/330px-Haile_Selassie_in_full_dress_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Haile_Selassie",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "하일레 셀라시에",
+     "description_ko": "1930년부터 1974년까지의 에티오피아 황제"
     },
     {
      "title": "Ethiopia",
      "description": "Country in East Africa",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/330px-Flag_of_Ethiopia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Ethiopia",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "에티오피아",
+     "description_ko": "동아프리카의 국가"
     },
     {
      "title": "1960 Ethiopian coup attempt",
      "description": "Attempted coup d'état against Ethiopian Emperor Haile Selassie",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Addis_abeba%2C_museo_etnografico%2C_nel_palazzo_di_haile_selassie_01.jpg/330px-Addis_abeba%2C_museo_etnografico%2C_nel_palazzo_di_haile_selassie_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/1960_Ethiopian_coup_attempt",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "1960년 에티오피아 쿠데타 미수",
+     "description_ko": "에티오피아 황제 하일레 셀라시에를 상대로 한 쿠데타 시도"
     },
     {
      "title": "December 13",
      "description": "Day of the year",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/December_13",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "12월 13일",
+     "description_ko": "연중 날짜"
     }
    ],
-   "text_ko": null
+   "text_ko": "에티오피아의 하일레 셀라시에 황제 충성파 군부대가 12월 13일에 시작된 쿠데타를 진압하고, 황제가 브라질에서 귀국함에 따라 권력을 반환했다. 하일레 셀라시는 아들의 죄를 사면했다."
   },
   {
    "year": 1960,
@@ -1325,11 +1325,11 @@
      "description": "1960 aviation disaster in Munich, West Germany",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Convair_C-131D_Samaritan_USAF.jpg/330px-Convair_C-131D_Samaritan_USAF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/1960_Munich_C-131_crash",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "1960년 뮌헨 C-131 추락 사고",
+     "description_ko": "1960년 서독 뮌헨 항공 재난"
     }
    ],
-   "text_ko": null
+   "text_ko": "뮌헨 C-131 추락 사고: 탑승 중이던 승객 및 승무원 20명과 지상에 있던 32명이 사망했다."
   },
   {
    "year": 1957,
@@ -1340,19 +1340,19 @@
      "description": "First operational American intercontinental ballistic missile",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/SM-65_Atlas",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "SM-65 아틀라스",
+     "description_ko": "최초의 실전 배치된 미국의 대륙간 탄도 미사일"
     },
     {
      "title": "Cape Canaveral, Florida",
      "description": "Small city in Florida, US",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Cape_Canaveral_City_Hall_FL.jpg/330px-Cape_Canaveral_City_Hall_FL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Cape_Canaveral%2C_Florida",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "플로리다주 케이프커내버럴",
+     "description_ko": "미국 플로리다주의 소도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "미국이 플로리다주 케이프커내버럴에서 최초의 아틀라스 대륙간 탄도 미사일을 성공적으로 발사했다."
   },
   {
    "year": 1951,
@@ -1379,11 +1379,11 @@
      "description": "Global intergovernmental organization",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/330px-Flag_of_the_United_Nations.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/United_Nations",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "유엔",
+     "description_ko": "세계적인 정부 간 국제기구"
     }
    ],
-   "text_ko": null
+   "text_ko": "미국 민권회의가 유엔에 \"우리는 제노사이드를 고발한다\"를 제출했다."
   },
   {
    "year": 1950,
@@ -1394,11 +1394,11 @@
      "description": "Family of US fighter aircraft",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/F-86_Sabre_hertiage_flight.jpg/330px-F-86_Sabre_hertiage_flight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "노스 아메리칸 F-86 세이버",
+     "description_ko": "미국 전투기 계열"
     }
    ],
-   "text_ko": null
+   "text_ko": "F-86 세이버의 한국에서의 첫 임무."
   },
   {
    "year": 1948,
@@ -1417,8 +1417,8 @@
      "description": "Far-left political party in Finland (1918–92)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Logo_-_Suomen_Kommunistinen_Puolue.png/330px-Logo_-_Suomen_Kommunistinen_Puolue.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Finland",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "핀란드 공산당",
+     "description_ko": "핀란드의 극좌 정당 (1918년~1992년)"
     },
     {
      "title": "State Police (Finland)",
@@ -1429,7 +1429,7 @@
      "description_ko": "핀란드의 경찰 기관 (1939년~1948년)"
     }
    ],
-   "text_ko": null
+   "text_ko": "핀란드 보안경찰이 전신인 국가경찰에서 공산주의 지도부를 축출하기 위해 설립되었다."
   },
   {
    "year": 1947,
@@ -1440,19 +1440,19 @@
      "description": "Cold War-era American jet bomber",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/NNSA-NSO-990.jpg/330px-NNSA-NSO-990.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Boeing_B-47_Stratojet",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "보잉 B-47 스트래토젯",
+     "description_ko": "냉전 시대 미국의 제트 폭격기"
     },
     {
      "title": "Strategic bomber",
      "description": "Type of military aircraft",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/B-1B_air_refueling.jpg/330px-B-1B_air_refueling.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Strategic_bomber",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "전략 폭격기",
+     "description_ko": "군용기의 종류"
     }
    ],
-   "text_ko": null
+   "text_ko": "보잉 B-47 스트래토젯 전략 폭격기의 첫 비행."
   },
   {
    "year": 1945,
@@ -1463,8 +1463,8 @@
      "description": "Region of West Asia with a historical Kurdish presence",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kurdish-inhabited_areas_%28orthographic_projection_with_inset%29.svg/330px-Kurdish-inhabited_areas_%28orthographic_projection_with_inset%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kurdistan",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "쿠르디스탄",
+     "description_ko": "역사적으로 쿠르드인이 거주해 온 서아시아의 지역"
     },
     {
      "title": "Flag of Kurdistan",
@@ -1483,7 +1483,7 @@
      "description_ko": "이란 서아제르바이잔주의 도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "쿠르디스탄 국기의 날, 동부 쿠르디스탄의 마하바드에서 쿠르디스탄의 국기가 처음 게양되었다."
   },
   {
    "year": 1944,
@@ -1510,8 +1510,8 @@
      "description": "United States Army unit on the Western Front of WWII",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/285th_Field_Artillery_Observation_Battalion",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "제285야전포병관측대대",
+     "description_ko": "제2차 세계 대전 서부 전선의 미국 육군 부대"
     },
     {
      "title": "Prisoner of war",
@@ -1526,16 +1526,16 @@
      "description": "Military branch of the SS (1933–1945)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bundesarchiv_Bild_101III-Wiegand-117-02%2C_Russland%2C_Kradsch%C3%BCtze%2C_Beiwagenkrad.jpg/330px-Bundesarchiv_Bild_101III-Wiegand-117-02%2C_Russland%2C_Kradsch%C3%BCtze%2C_Beiwagenkrad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Waffen-SS",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "무장친위대",
+     "description_ko": "친위대의 군사 부문 (1933년~1945년)"
     },
     {
      "title": "Kampfgruppe",
      "description": "German term for combat formations in WWI and WWII",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Advance_of_the_Panzerjager-Abteilung_39-AC1942.jpg/330px-Advance_of_the_Panzerjager-Abteilung_39-AC1942.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kampfgruppe",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "전투단",
+     "description_ko": "제1차 및 제2차 세계 대전 당시 독일의 전투 편성 용어"
     },
     {
      "title": "Joachim Peiper",
@@ -1546,7 +1546,7 @@
      "description_ko": "무장친위대 지휘관이자 전범 (1915년~1976년)"
     }
    ],
-   "text_ko": null
+   "text_ko": "제2차 세계 대전: 벌지 전투: 말메디 학살: 미 육군 제285야전포병관측대대 포로들이 무장친위대 요아힘 파이퍼 전투단에 의해 총살당했다."
   },
   {
    "year": 1943,
@@ -1557,19 +1557,19 @@
      "description": "American federal law enacted in 1882",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Great_Seal_of_the_United_States_%28obverse%29.svg/330px-Great_Seal_of_the_United_States_%28obverse%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Chinese_Exclusion_Act",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "중국인 배척법",
+     "description_ko": "1882년에 제정된 미국의 연방 법률"
     },
     {
      "title": "Chinese Exclusion Repeal Act",
      "description": "U.S. federal law that repealed the Chinese Exclusion Act",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Great_Seal_of_the_United_States_%28obverse%29.svg/330px-Great_Seal_of_the_United_States_%28obverse%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Chinese_Exclusion_Repeal_Act",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "중국인 배척법 폐지법",
+     "description_ko": "중국인 배척법을 폐지한 미국의 연방 법률"
     }
    ],
-   "text_ko": null
+   "text_ko": "1882년법이 폐지되고 매그너슨법이 도입됨에 따라 모든 중국인이 다시 미국의 시민이 되는 것이 허용되었다."
   },
   {
    "year": 1939,
@@ -1612,11 +1612,11 @@
      "description": "Capital and largest city of Uruguay",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/PALACIO_LEGISLATIVO_01.JPG/330px-PALACIO_LEGISLATIVO_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Montevideo",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "몬테비데오",
+     "description_ko": "우루과이의 수도이자 최대 도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "제2차 세계 대전: 라플라타강 전투: 아드미랄 그라프 슈페가 몬테비데오 외곽에서 한스 랑스도르프 함장에 의해 자침되었다."
   },
   {
    "year": 1938,
@@ -1627,27 +1627,27 @@
      "description": "German nuclear chemist and Nobel laureate (1879–1968)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Otto_Hahn_1970.jpg/330px-Otto_Hahn_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Otto_Hahn",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "오토 한",
+     "description_ko": "독일의 핵화학자이자 노벨상 수상자 (1879년~1968년)"
     },
     {
      "title": "Nuclear fission",
      "description": "Reaction that splits an atomic nucleus",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Nuclear_fission.svg/330px-Nuclear_fission.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Nuclear_fission",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "핵분열",
+     "description_ko": "원자핵이 쪼개지는 반응"
     },
     {
      "title": "Nuclear power",
      "description": "Power generated from nuclear reactions",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2011-05-10_18-57-46_Switzerland_-_Wil_crop.jpg/330px-2011-05-10_18-57-46_Switzerland_-_Wil_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Nuclear_power",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "원자력",
+     "description_ko": "핵반응으로 생성되는 에너지"
     }
    ],
-   "text_ko": null
+   "text_ko": "오토 한이 핵에너지의 과학적, 기술적 기반인 무거운 원소 우라늄의 핵분열을 발견했다."
   },
   {
    "year": 1935,
@@ -1658,19 +1658,19 @@
      "description": "Airliner and military transport aircraft family",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Douglas_DC-3%2C_SE-CFP.jpg/330px-Douglas_DC-3%2C_SE-CFP.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Douglas_DC-3",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "더글러스 DC-3",
+     "description_ko": "여객기 및 군용 수송기 기종"
     },
     {
      "title": "Santa Monica Airport",
      "description": "Airport in Santa Monica, California",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Santa_Monica_Airport_-_California.jpg/330px-Santa_Monica_Airport_-_California.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Santa_Monica_Airport",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "산타모니카 공항",
+     "description_ko": "미국 캘리포니아주 산타모니카의 공항"
     }
    ],
-   "text_ko": null
+   "text_ko": "더글러스 DC-3: 쌍발 여객기가 산타모니카에서 첫 비행을 했다."
   },
   {
    "year": 1933,
@@ -1681,43 +1681,43 @@
      "description": "1933 American football championship game",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/1933_NFL_Championship_Program.jpg/330px-1933_NFL_Championship_Program.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/1933_NFL_Championship_Game",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "1933년 NFL 챔피언십 게임",
+     "description_ko": "1933년 미식축구 챔피언십 경기"
     },
     {
      "title": "Wrigley Field",
      "description": "Baseball stadium in Chicago, Illinois, US",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wrigley_Field_in_line_with_sign.jpg/330px-Wrigley_Field_in_line_with_sign.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Wrigley_Field",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "리글리 필드",
+     "description_ko": "미국 일리노이주 시카고의 야구장"
     },
     {
      "title": "Chicago",
      "description": "Most populous city in Illinois, US",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chicago_River_ferry_b.jpg/330px-Chicago_River_ferry_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Chicago",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "시카고",
+     "description_ko": "미국 일리노이주에서 가장 인구가 많은 도시"
     },
     {
      "title": "New York Giants",
      "description": "NFL team in East Rutherford, New Jersey",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/New_York_Giants_logo.svg/330px-New_York_Giants_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/New_York_Giants",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "뉴욕 자이언츠",
+     "description_ko": "미국 뉴저지주 이스트러더퍼드에 연고지를 둔 NFL 팀"
     },
     {
      "title": "Chicago Bears",
      "description": "NFL team in Chicago, Illinois",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/15/Chicago_Bears_logo_primary.svg/330px-Chicago_Bears_logo_primary.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Chicago_Bears",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "시카고 베어스",
+     "description_ko": "미국 일리노이주 시카고에 연고지를 둔 NFL 팀"
     }
    ],
-   "text_ko": null
+   "text_ko": "시카고의 리글리 필드에서 뉴욕 자이언츠와 시카고 베어스의 대결로 최초의 NFL 챔피언십 게임이 치러졌다. 베어스가 23대 21로 승리했다."
   },
   {
    "year": 1928,
@@ -1728,51 +1728,51 @@
      "description": "Indian revolutionary (1907–1931)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Lahore_conspiracy_case_poster_9th_Oct_193o_jindal_sunam_12x9_copy_%28cropped%29.jpg/330px-Lahore_conspiracy_case_poster_9th_Oct_193o_jindal_sunam_12x9_copy_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Bhagat_Singh",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "바가트 싱",
+     "description_ko": "인도의 독립운동가 (1907년~1931년)"
     },
     {
      "title": "Sukhdev Thapar",
      "description": "Indian revolutionary (1907–1931)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Martyr_Sukhdev_Thapar.jpg/330px-Martyr_Sukhdev_Thapar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Sukhdev_Thapar",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "수크데프 타파르",
+     "description_ko": "인도의 독립운동가 (1907년~1931년)"
     },
     {
      "title": "Shivaram Rajguru",
      "description": "Indian anti-colonial revolutionary and independence activist (1908–1931)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Martyr_Shivram_Hari_Rajguru.jpg/330px-Martyr_Shivram_Hari_Rajguru.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Shivaram_Rajguru",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "시바람 라주구루",
+     "description_ko": "인도의 반식민지 혁명가이자 독립운동가 (1908년~1931년)"
     },
     {
      "title": "Lahore",
      "description": "Capital of Punjab, Pakistan",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Lahore_Fort_view_from_Baradari.jpg/330px-Lahore_Fort_view_from_Baradari.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Lahore",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "라호르",
+     "description_ko": "파키스탄 펀자브주의 수도"
     },
     {
      "title": "Punjab",
      "description": "Geographical region in South Asia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Punjab_map_%28topographic%29_with_cities.png/330px-Punjab_map_%28topographic%29_with_cities.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Punjab",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "펀자브",
+     "description_ko": "남아시아의 지리적 지역"
     },
     {
      "title": "Lala Lajpat Rai",
      "description": "Indian nationalist politician and independence activist (1865–1928)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Mahatma_Lala_Lajpat_Rai.jpg/330px-Mahatma_Lala_Lajpat_Rai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Lala_Lajpat_Rai",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "랄라 라즈파트 라이",
+     "description_ko": "인도의 민족주의 정치가이자 독립운동가 (1865년~1928년)"
     }
    ],
-   "text_ko": null
+   "text_ko": "인도의 독립운동가 바가트 싱, 수크데프 타파르, 시바람 라주구루가 경찰의 폭행으로 사망한 날라 라즈파트 라이의 죽음에 복수하기 위해 펀자브주 라호르에서 영국의 경찰관 제임스 손더스를 암살했다. 세 사람은 1931년에 처형되었다."
   },
   {
    "year": 1927,
@@ -1783,11 +1783,11 @@
      "description": "Indian revolutionary (1901–1927)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Rajendranath_Lahiri_painting.jpg/330px-Rajendranath_Lahiri_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Rajendra_Lahiri",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "라젠드라 라히리",
+     "description_ko": "인도의 독립운동가 (1901년~1927년)"
     }
    ],
-   "text_ko": null
+   "text_ko": "인도의 독립운동가 라젠드라 라히리가 예정된 날짜보다 이틀 앞서 인도 우타르프라데시주 곤다 교도소에서 교수형에 처해졌다."
   },
   {
    "year": 1926,
@@ -1806,8 +1806,8 @@
      "description": "Country in Northern Europe",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/330px-Flag_of_Lithuania.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Lithuania",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "리투아니아",
+     "description_ko": "북유럽의 국가"
     },
     {
      "title": "1926 Lithuanian coup d'état",
@@ -1818,7 +1818,7 @@
      "description_ko": "1926년 리투아니아의 군사 쿠데타"
     }
    ],
-   "text_ko": null
+   "text_ko": "1926년 쿠데타가 성공하면서 아안타나스 스메토나가 리투아니아의 권력을 잡았다."
   },
   {
    "year": 1918,
@@ -1845,11 +1845,11 @@
      "description": "Internal territory of Australia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_the_Northern_Territory.svg/330px-Flag_of_the_Northern_Territory.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Northern_Territory",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "노던테리토리",
+     "description_ko": "오스트레일리아의 내부 준주"
     }
    ],
-   "text_ko": null
+   "text_ko": "다윈 반란: 오스트레일리아 노던테리토리주 다윈의 관저로 최대 1,000명의 시위대가 행진했다."
   },
   {
    "year": 1907,
@@ -1860,8 +1860,8 @@
      "description": "King of Bhutan from 1907 to 1926",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ugyen_Wangchuck%2C_1905_%28cropped%29.jpg/330px-Ugyen_Wangchuck%2C_1905_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Ugyen_Wangchuck",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "우겐 왕추크",
+     "description_ko": "1907년부터 1926년까지의 부탄 국왕"
     },
     {
      "title": "Bhutan",
@@ -1872,7 +1872,7 @@
      "description_ko": "남아시아의 국가"
     }
    ],
-   "text_ko": null
+   "text_ko": "우겐 왕추크가 부탄의 초대 국왕으로 즉위했다."
   },
   {
    "year": 1903,
@@ -1883,27 +1883,27 @@
      "description": "American aviation pioneers, inventors of the airplane",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Orville_Wright_1905-crop.jpg/330px-Orville_Wright_1905-crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Wright_brothers",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "라이트 형제",
+     "description_ko": "미국의 항공 선구자이자 비행기의 발명가"
     },
     {
      "title": "Wright Flyer",
      "description": "First powered aircraft built by the Wright brothers",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/330px-First_flight2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Wright_Flyer",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "라이트 플라이어",
+     "description_ko": "라이트 형제가 제작한 최초의 동력 비행기"
     },
     {
      "title": "Kitty Hawk, North Carolina",
      "description": "Town in North Carolina, United States",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Dare_County_North_Carolina_incorporated_and_unincorporated_areas_Kitty_Hawk_highlighted.svg/330px-Dare_County_North_Carolina_incorporated_and_unincorporated_areas_Kitty_Hawk_highlighted.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kitty_Hawk%2C_North_Carolina",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "노스캐롤라이나주 키티호크",
+     "description_ko": "미국 노스캐롤라이나주의 마을"
     }
    ],
-   "text_ko": null
+   "text_ko": "라이트 형제가 노스캐롤라이나주 키티호크에서 라이트 플라이어를 타고 인류 최초로 동력 조종 비행에 성공했다."
   },
   {
    "year": 1896,
@@ -1934,7 +1934,7 @@
      "description_ko": "대규모 실내 공연장"
     }
    ],
-   "text_ko": null
+   "text_ko": "북아메리카에서 최초로 인공 얼음 표면을 만드는 기술을 갖춘 다목적 경기장이었던 미국 펜실베이니아주 피츠버그의 쉥리 파크 카지노가 화재로 소실되었다."
   },
   {
    "year": 1892,
@@ -5781,7 +5781,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "페넬로페 피츠제럴드, 영국의 작가이자 시인 (2000년 사망)"
   },
   {
    "year": 1914,
@@ -5796,7 +5796,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "무슈타크 알리, 인도의 크리켓 선수 (2005년 사망)"
   },
   {
    "year": 1914,
@@ -5819,7 +5819,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "페르난도 알론소, 쿠바의 발레 무용수이자 쿠바 국립 발레단 공동 설립자 (2013년 사망)"
   },
   {
    "year": 1913,
@@ -5842,7 +5842,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "버트 배스킨, 미국의 사업가이자 배스킨라빈스 공동 설립자 (1967년 사망)"
   },
   {
    "year": 1912,
@@ -5865,7 +5865,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에드워드 쇼트, 글레나마라 남작, 영국의 군인이자 정치인, 추밀원 의장 (2012년 사망)"
   },
   {
    "year": 1910,
@@ -5880,7 +5880,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에크나트 이스와란, 인도계 미국의 교육자이자 작가 (1999년 사망)"
   },
   {
    "year": 1910,
@@ -5895,7 +5895,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "사이 올리버, 미국의 싱어송라이터이자 트럼펫 연주자 (1988년 사망)"
   },
   {
    "year": 1908,
@@ -5918,7 +5918,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "윌러드 리비, 미국의 화학자이자 학자, 노벨상 수상자 (1980년 사망)"
   },
   {
    "year": 1906,
@@ -5933,7 +5933,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "페르난두 로페스그라사, 포르투갈의 작곡가이자 지휘자 (1994년 사망)"
   },
   {
    "year": 1906,
@@ -5948,7 +5948,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "러셀 C. 뉴하우스, 미국의 조종사이이자 엔지니어 (1998년 사망)"
   },
   {
    "year": 1905,
@@ -5963,7 +5963,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "시모 해위해, 핀란드의 군인이자 저격수 (2002년 사망)"
   },
   {
    "year": 1905,
@@ -5994,7 +5994,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "모하마드 히다야툴라, 제11대 인도 대법원장 및 정치인, 제6대 인도 부통령 (1992년 사망)"
   },
   {
    "year": 1905,
@@ -6009,7 +6009,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에리쿠 베리싱구, 브라질의 작가이자 번역가 (1975년 사망)"
   },
   {
    "year": 1904,
@@ -6024,7 +6024,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "폴 카드머스, 미국의 화가이자 일러스트레이터 (1999년 사망)"
   },
   {
    "year": 1903,
@@ -6039,7 +6039,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "어스킨 콜드웰, 미국의 소설가이자 단편소설 작가 (1987년 사망)"
   },
   {
    "year": 1903,
@@ -6054,7 +6054,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "레이 노블, 영국의 악단장, 작곡가이자 배우 (1978년 사망)"
   },
   {
    "year": 1900,
@@ -6069,7 +6069,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "메리 카트라이트, 영국의 수학자이자 학자, 혼돈이 있는 동역학계를 최초로 분석한 사람들 중 한 명 (1998년 사망)"
   },
   {
    "year": 1898,
@@ -6084,7 +6084,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로런 머천트, 미국의 단거리 육상 선수 (1979년 사망)"
   },
   {
    "year": 1895,
@@ -6099,7 +6099,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제럴드 패터슨, 오스트레일리아의 테니스 선수 (1967년 사망)"
   },
   {
    "year": 1894,
@@ -6114,7 +6114,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "아서 피들러, 미국의 지휘자 (1979년 사망)"
   },
   {
    "year": 1894,
@@ -6129,7 +6129,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "패트릭 플린, 아일랜드계 미국의 육상 선수이자 군인 (1969년 사망)"
   },
   {
    "year": 1894,
@@ -6152,7 +6152,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "빔 스헤르메르호른, 네덜란드의 지도 제작자, 엔지니어이자 정치인, 네덜란드 총리 (1977년 사망)"
   },
   {
    "year": 1893,
@@ -6167,7 +6167,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "찰스 C. 뱅크스, 영국의 선장이자 조종사 (1971년 사망)"
   },
   {
    "year": 1893,
@@ -6182,7 +6182,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에르빈 피스카토어, 독일의 연출가이자 제작자 (1966년 사망)"
   },
   {
    "year": 1892,
@@ -6197,7 +6197,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "샘 배리, 미국의 농구 선수이자 코치 (1950년 사망)"
   },
   {
    "year": 1890,
@@ -6212,7 +6212,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "프로이센 왕자 요아힘 (1920년 사망)"
   },
   {
    "year": 1887,
@@ -6227,7 +6227,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "요세프 라다, 체코의 화가이자 일러스트레이터 (1957년 사망)"
   },
   {
    "year": 1884,
@@ -6242,7 +6242,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "앨리슨 어틀리, 영국의 아동 도서 작가 (1976년 사망)"
   },
   {
    "year": 1881,
@@ -6257,7 +6257,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "오브리 포크너, 남아프리카공화국계 영국의 크리켓 선수이자 코치 (1930년 사망)"
   },
   {
    "year": 1874,
@@ -6277,10 +6277,10 @@
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg/330px-Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
      "title_ko": null,
-     "description_ko": null
+     "description_ko": "정부 수반"
     }
    ],
-   "text_ko": null
+   "text_ko": "윌리엄 라이언 매켄지 킹, 캐나다의 경제학자이자 정치인, 제10대 캐나다 총리 (1950년 사망)"
   },
   {
    "year": 1873,
@@ -6295,7 +6295,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "포드 매덕스 포드, 영국의 소설가, 시인이자 평론가 (1939년 사망)"
   },
   {
    "year": 1866,
@@ -6318,7 +6318,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "카지스 그리니우스, 리투아니아의 의사이이자 정치인, 제3대 리투아니아 대통령 (1950년 사망)"
   },
   {
    "year": 1859,
@@ -6333,7 +6333,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "폴 세자르 엘뢰, 프랑스의 화가이자 일러스트레이터 (1927년 사망)"
   },
   {
    "year": 1858,
@@ -6348,7 +6348,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에바 난센, 노르웨이의 메조소프라노 가수이자 여성 스키 선구자 (1907년 사망)"
   },
   {
    "year": 1853,
@@ -6371,7 +6371,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "피에르 폴 에밀 루, 프랑스의 의사이이자 면역학자, 파스퇴르 연구소 공동 설립자 (1933년 사망)"
   },
   {
    "year": 1847,
@@ -6386,7 +6386,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에밀 파게, 프랑스의 작가이자 평론가 (1916년 사망)"
   },
   {
    "year": 1842,
@@ -6401,7 +6401,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "소푸스 리, 노르웨이의 수학자이자 학자 (1899년 사망)"
   },
   {
    "year": 1840,
@@ -6416,7 +6416,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "노즈 미치쓰라, 일본의 육군대장 (1908년 사망)"
   },
   {
    "year": 1835,
@@ -6431,7 +6431,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "알렉산더 에마누엘 아가시, 스위스계 미국의 어류학자이자 엔지니어 (1910년 사망)"
   },
   {
    "year": 1830,
@@ -6446,7 +6446,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "쥘 드 공쿠르, 프랑스의 작가이자 평론가 (1870년 사망)"
   },
   {
    "year": 1827,
@@ -6461,7 +6461,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "알렉산더 바실코 폰 제레츠키, 오스트리아의 변호사이이자 정치인 (1893년 사망)"
   },
   {
    "year": 1812,
@@ -6476,7 +6476,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "빌헬름 페테르센, 덴마크의 화가 (1880년 사망)"
   },
   {
    "year": 1807,
@@ -6491,7 +6491,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "존 그린리프 휘티어, 미국의 시인이이자 운동가 (1892년 사망)"
   },
   {
    "year": 1798,
@@ -6506,7 +6506,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "빌헬미네 폰 브로헴, 독일의 플루트 연주자, 가수이자 배우 (1839년 사망)"
   },
   {
    "year": 1797,
@@ -6521,7 +6521,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "조셉 헨리, 미국의 물리학자이자 엔지니어 (1878년 사망)"
   },
   {
    "year": 1796,
@@ -6536,7 +6536,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "토머스 챈들러 할리버턴, 캐나다의 판사이이자 정치인 (1865년 사망)"
   },
   {
    "year": 1778,
@@ -6551,7 +6551,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "험프리 데이비, 영국의 화학자이자 물리학자 (1829년 사망)"
   },
   {
    "year": 1749,
@@ -6566,7 +6566,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "도메니코 치마로사, 이탈리아의 작곡가이자 교육자 (1801년 사망)"
   },
   {
    "year": 1734,
@@ -6581,7 +6581,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마리아 1세 (포르투갈) (1816년 사망)"
   },
   {
    "year": 1706,
@@ -6596,7 +6596,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에밀리 뒤 샤틀레, 프랑스의 수학자이자 물리학자 (1749년 사망)"
   },
   {
    "year": 1699,
@@ -6611,7 +6611,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "샤를루이 미옹, 프랑스의 작곡가이자 교육자 (1775년 사망)"
   },
   {
    "year": 1685,
@@ -6626,7 +6626,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "토머스 티켈, 영국의 시인 (1740년 사망)"
   },
   {
    "year": 1632,
@@ -6641,7 +6641,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "앤서니 우드, 영국의 역사가이자 작가 (1695년 사망)"
   },
   {
    "year": 1619,
@@ -6656,7 +6656,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "라인 공자 루퍼트 (1682년 사망)"
   },
   {
    "year": 1616,
@@ -6671,7 +6671,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로저 레스트레인지, 영국의 팜플렛 제작자이자 작가 (1704년 사망)"
   },
   {
    "year": 1574,
@@ -6686,7 +6686,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "페드로 텔레스히론 제3대 오수나 공작, 스페인의 귀족이자 정치인 (1624년 사망)"
   },
   {
    "year": 1556,
@@ -6701,7 +6701,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "압둘 라힘 칸이카나, 무굴 제국의 시인 (1627년 사망)"
   },
   {
    "year": 1554,
@@ -6716,7 +6716,7 @@
      "description_ko": "1583년부터 1612년까지의 쾰른 선제후 겸 대주교"
     }
    ],
-   "text_ko": null
+   "text_ko": "바이에른의 에른스트, 로마 가톨릭 주교 (1612년 사망)"
   },
   {
    "year": 1267,
@@ -6731,7 +6731,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "고우다텐노, 일본의 천황 (1324년 사망)"
   },
   {
    "year": 1239,
@@ -6746,7 +6746,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "구조 요리쓰구, 일본의 쇼군 (1256년 사망)"
   }
  ],
  "deaths": [
@@ -6763,7 +6763,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "윌리엄 러시, 영국의 배우 (1994년 출생)"
   },
   {
    "year": 2024,
@@ -6778,7 +6778,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "이고르 키릴로프, 러시아의 장군 (1970년 출생)"
   },
   {
    "year": 2024,
@@ -6793,7 +6793,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마리사 파레데스, 스페인의 영화 배우 (1946년 출생)"
   },
   {
    "year": 2023,
@@ -6808,7 +6808,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로나도 발데스, 필리핀의 배우 (1947년 출생)"
   },
   {
    "year": 2023,
@@ -6823,7 +6823,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제임스 매캐프리, 미국의 배우 (1958년 출생)"
   },
   {
    "year": 2020,
@@ -6838,7 +6838,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제러미 벌록, 영국의 배우 (1945년 출생)"
   },
   {
    "year": 2020,
@@ -6853,7 +6853,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "앨런 다인스, 미국의 정치인 (1921년 출생)"
   },
   {
    "year": 2016,
@@ -6868,7 +6868,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "벤자민 A. 길먼, 미국의 군인이자 정치인 (1922년 출생)"
   },
   {
    "year": 2016,
@@ -6883,7 +6883,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "헨리 하임리히, 미국의 의사 (1920년 출생)"
   },
   {
    "year": 2016,
@@ -6898,7 +6898,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "고든 헌트, 미국의 성우 연출가 (1929년 출생)"
   },
   {
    "year": 2015,
@@ -6913,7 +6913,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "할 브라운, 미국의 야구 선수이자 감독 (1924년 출생)"
   },
   {
    "year": 2015,
@@ -6928,7 +6928,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "하야이시 오사무, 미국계 일본인의 생화학자이자 학자 (1920년 출생)"
   },
   {
    "year": 2015,
@@ -6943,7 +6943,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마이클 위쇼그로드, 독일계 미국의 철학자이자 신학자 (1928년 출생)"
   },
   {
    "year": 2014,
@@ -6958,7 +6958,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "디터 그라우, 독일계 미국의 과학자이자 엔지니어 (1913년 출생)"
   },
   {
    "year": 2014,
@@ -6973,7 +6973,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리처드 C. 호틀렛, 미국의 언론인 (1917년 출생)"
   },
   {
    "year": 2014,
@@ -6988,7 +6988,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "올레흐 리셰하, 우크라이나의 시인이이자 극작작가 (1949년 출생)"
   },
   {
    "year": 2014,
@@ -7003,7 +7003,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로웰 스튜어드, 미국의 선장 (1919년 출생)"
   },
   {
    "year": 2014,
@@ -7026,7 +7026,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "이반 베키치, 크로아티아의 대령, 변호사이이자 정치인, 크로아티아 내무장관 (1938년 출생)"
   },
   {
    "year": 2013,
@@ -7041,7 +7041,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "프레드 브뤼머, 라트비아계 캐나다의 사진작가 (1929년 출생)"
   },
   {
    "year": 2013,
@@ -7056,7 +7056,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리카르도 마리아 카를레스 고르도, 스페인의 추기경 (1926년 출생)"
   },
   {
    "year": 2013,
@@ -7071,7 +7071,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리처드 헤프너, 미국의 역사가이자 텔레비전 진행자 (1925년 출생)"
   },
   {
    "year": 2013,
@@ -7086,7 +7086,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "가시부치 데쓰로, 일본의 드러머, 작사가이자 프로듀서 (1950년 출생)"
   },
   {
    "year": 2013,
@@ -7101,7 +7101,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "자넷 로울리, 미국의 유전학자이자 생물학자 (1925년 출생)"
   },
   {
    "year": 2013,
@@ -7116,7 +7116,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "코니 판리엇호턴, 네덜란드의 요트 선수 (1926년 출생)"
   },
   {
    "year": 2012,
@@ -7131,7 +7131,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리처드 아담스, 필리핀계 미국의 운동가 (1947년 출생)"
   },
   {
    "year": 2012,
@@ -7154,7 +7154,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제임스 고어, 미국의 사제이자 운동가, 아틀란티스 칼리지 공동 설립자 (1922년 출생)"
   },
   {
    "year": 2012,
@@ -7169,7 +7169,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "대니얼 이노우에, 미국의 선장이자 정치인 (1924년 출생)"
   },
   {
    "year": 2012,
@@ -7184,7 +7184,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로리에 라피에르, 캐나다의 역사가, 언론인이이자 정치인 (1929년 출생)"
   },
   {
    "year": 2012,
@@ -7199,7 +7199,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "프랭크 파스토레, 미국의 야구 선수이자 라디오 진행자 (1957년 출생)"
   },
   {
    "year": 2011,
@@ -7222,7 +7222,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에바 에크발, 베네수엘라의 언론인이이자 작가, 미스 베네수엘라 2000 (1983년 출생)"
   },
   {
    "year": 2011,
@@ -7245,7 +7245,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "김정일, 조선민주주의인민공화국의 지휘관이자 정치인, 제2대 조선민주주의인민공화국의 최고지도자 (1941년 출생)"
   },
   {
    "year": 2010,
@@ -7260,7 +7260,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "캡틴 비프하트, 미국의 싱어송라이터 (1941년 출생)"
   },
   {
    "year": 2010,
@@ -7275,7 +7275,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "월트 드로포, 미국의 농구이자 야구 선수 (1923년 출생)"
   },
   {
    "year": 2010,
@@ -7290,7 +7290,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "랠프 코츠, 영국의 축구 선수 (1946년 출생)"
   },
   {
    "year": 2009,
@@ -7305,7 +7305,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "크리스 헨리, 미국의 미식축구 선수 (1983년 출생)"
   },
   {
    "year": 2009,
@@ -7320,7 +7320,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제니퍼 존스, 미국의 배우 (1919년 출생)"
   },
   {
    "year": 2009,
@@ -7335,7 +7335,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "알레나 리드 홀, 미국의 배우 (1946년 출생)"
   },
   {
    "year": 2008,
@@ -7350,7 +7350,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "새미 보, 미국의 미식축구 선수이자 코치 (1914년 출생)"
   },
   {
    "year": 2008,
@@ -7365,7 +7365,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "프레디 브렉, 독일의 싱어송라이터, 프로듀서이자 언론인 (1942년 출생)"
   },
   {
    "year": 2008,
@@ -7380,7 +7380,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "데이브 스미스, 미국의 야구 선수이자 코치 (1955년 출생)"
   },
   {
    "year": 2008,
@@ -7403,7 +7403,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "그레구아르, 콩고의 침팬지, 기록상 최고령 (1942년 출생)"
   },
   {
    "year": 2006,
@@ -7418,7 +7418,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "래리 셰리, 미국의 야구 선수이자 코치 (1935년 출생)"
   },
   {
    "year": 2005,
@@ -7433,7 +7433,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "잭 앤더슨, 미국의 언론인이이자 작가 (1922년 출생)"
   },
   {
    "year": 2005,
@@ -7448,7 +7448,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마르크 파브로, 캐나다의 배우이자 시인 (1929년 출생)"
   },
   {
    "year": 2005,
@@ -7463,7 +7463,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "할리안 우담, 에스토니아의 동양학자이자 학자 (1936년 출생)"
   },
   {
    "year": 2004,
@@ -7478,7 +7478,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "톰 웨셀만, 미국의 화가이자 조각가 (1931년 출생)"
   },
   {
    "year": 2003,
@@ -7493,7 +7493,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "오토 그레이엄, 미국의 미식축구 선수이자 코치 (1921년 출생)"
   },
   {
    "year": 2002,
@@ -7516,7 +7516,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "K. W. 데바나야감, 스리랑카의 변호사이이자 정치인, 제10대 스리랑카 법무장관 (1910년 출생)"
   },
   {
    "year": 1999,
@@ -7531,7 +7531,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "렉스 앨런, 미국의 싱어송라이터이자 배우 (1920년 출생)"
   },
   {
    "year": 1999,
@@ -7546,7 +7546,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "그로버 워싱턴 주니어, 미국의 싱어송라이터이자 색소폰 연주자 (1943년 출생)"
   },
   {
    "year": 1999,
@@ -7561,7 +7561,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "C. 반 우드워드, 미국의 역사가이자 학자 (1908년 출생)"
   },
   {
    "year": 1992,
@@ -7576,7 +7576,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "귄터 안데르스, 독일의 언론인이이자 철학자 (1902년 출생)"
   },
   {
    "year": 1992,
@@ -7591,7 +7591,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "다나 앤드루스, 미국의 배우 (1909년 출생)"
   },
   {
    "year": 1987,
@@ -7606,7 +7606,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "베르나르두스 요하네스 알프링크, 네덜란드의 추기경 (1900년 출생)"
   },
   {
    "year": 1987,
@@ -7621,7 +7621,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "린다 웡, 미국의 포르노 배우 (1951년 출생)"
   },
   {
    "year": 1987,
@@ -7636,7 +7636,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마르그리트 유르스나르, 벨기에계 미국의 작가이자 시인 (1903년 출생)"
   },
   {
    "year": 1986,
@@ -7651,7 +7651,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "기예르모 카노 이사사, 콜롬비아의 언론인 (1925년 출생)"
   },
   {
    "year": 1982,
@@ -7666,7 +7666,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "호머 S. 퍼거슨, 미국의 변호사, 판사이이자 정치인 (1889년 출생)"
   },
   {
    "year": 1981,
@@ -7681,7 +7681,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "안티오호스 에반겔라토스, 그리스의 작곡가이자 지휘자 (1903년 출생)"
   },
   {
    "year": 1978,
@@ -7696,7 +7696,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "돈 엘리스, 미국의 트럼펫 연주자, 작곡가이자 악단장 (1934년 출생)"
   },
   {
    "year": 1970,
@@ -7730,8 +7730,8 @@
      "description": "Head of government",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Coat_of_arms_of_the_Commonwealth_of_Australia.svg/330px-Coat_of_arms_of_the_Commonwealth_of_Australia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Australia",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "오스트레일리아의 총리",
+     "description_ko": "정부 수반"
     }
    ],
    "text_ko": "해럴드 홀트, 오스트레일리아의 변호사, 정치인이자 제17대 오스트레일리아 총리 (1908년 출생)"
@@ -7964,8 +7964,8 @@
      "description": "Indian revolutionary (1901–1927)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Rajendranath_Lahiri_painting.jpg/330px-Rajendranath_Lahiri_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Rajendra_Lahiri",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "라젠드라 라히리",
+     "description_ko": "인도의 독립운동가 (1901년~1927년)"
     }
    ],
    "text_ko": "라젠드라 라히리, 인도의 독립운동가 (1892년 출생)"
