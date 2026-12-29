@@ -1,14 +1,14 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T06:58:43Z",
+ "generated_at": "2026-12-29T10:35:46Z",
  "source": "Wikipedia (en) — On this day",
  "translation": {
   "models": [
    "gemini-2.5-flash"
   ],
-  "translated": 711,
+  "translated": 831,
   "total": 831,
-  "complete": false
+  "complete": true
  },
  "selected": [
   {
@@ -561,7 +561,7 @@
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Spomen_park_Brezovica.JPG/330px-Spomen_park_Brezovica.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Sisak-Moslavina_County",
      "title_ko": "시사크모슬라비나주",
-     "description_ko": null
+     "description_ko": "크로아티아의 주"
     }
    ],
    "text_ko": "크로아티아 시사크모슬라비나주의 페트리냐 마을 인근에서 규모 6.4의 지진이 발생하여 7명이 사망했다."
@@ -575,27 +575,27 @@
      "description": "Two suicide bombings in the city of Volgograd, Volgograd Oblast, Southern Russia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%D0%92%D0%B7%D1%80%D1%8B%D0%B2_%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_I_%281%29.jpg/330px-%D0%92%D0%B7%D1%80%D1%8B%D0%B2_%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_I_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/December_2013_Volgograd_bombings",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "2013년 12월 볼로그라드 폭탄 테러",
+     "description_ko": "러시아 남부 볼로그라드주 볼로그라드에서 발생한 두 건의 자살 폭탄 테러"
     },
     {
      "title": "Volgograd railway station",
      "description": "Major railway station in Volgograd, Volgograd Oblast, Russia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/May2015_Volgograd_img18_Central_station.jpg/330px-May2015_Volgograd_img18_Central_station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Volgograd_railway_station",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "볼로그라드역",
+     "description_ko": "러시아 볼로그라드주의 주요 철도역"
     },
     {
      "title": "Volgograd",
      "description": "City in Volgograd Oblast, Russia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ef/MotherlandCalls1984.jpg/330px-MotherlandCalls1984.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Volgograd",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "볼로그라드",
+     "description_ko": "러시아 볼로그라드주의 도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "러시아 남부 도시 볼로그라드의 볼로그라드 1역에서 자살 폭탄 테러가 발생하여 최소 18명이 사망하고 40명이 부상당했다."
   },
   {
    "year": 2013,
@@ -606,15 +606,15 @@
      "description": "Motorsport championship held worldwide",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2010_Malaysian_GP_opening_lap.jpg/330px-2010_Malaysian_GP_opening_lap.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Formula_One",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "포뮬러 원",
+     "description_ko": "전 세계에서 개최되는 모터스포츠 선수권 대회"
     },
     {
      "title": "List of Formula One World Drivers' Champions",
      "description": "",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Schumacher_china_2012_crop.jpg/330px-Schumacher_china_2012_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
-     "title_ko": null,
+     "title_ko": "포뮬러 원 월드 드라이버 챔피언 목록",
      "description_ko": null
     },
     {
@@ -622,11 +622,11 @@
      "description": "German racing driver (born 1969)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Michael_Schumacher%2C_September_2005.jpg/330px-Michael_Schumacher%2C_September_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Michael_Schumacher",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "미하엘 슈마허",
+     "description_ko": "독일의 레이싱 선수 (1969년 출생)"
     }
    ],
-   "text_ko": null
+   "text_ko": "포뮬러 원 7회 우승자인 미하엘 슈마허가 프랑스 알프스에서 스키를 타던 중 심각한 머리 부상을 입었다."
   },
   {
    "year": 2012,
@@ -637,35 +637,35 @@
      "description": "Airliner by Tupolev",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Air_Koryo%2C_Tupolev_Tu-204-100B%2C_P-633_%282%29.jpg/330px-Air_Koryo%2C_Tupolev_Tu-204-100B%2C_P-633_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-204",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "투폴레프 Tu-204",
+     "description_ko": "투폴레프의 여객기"
     },
     {
      "title": "Red Wings Airlines Flight 9268",
      "description": "2012 aviation accident in Russia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Red_Wings_RA-64047_wreckage.png/330px-Red_Wings_RA-64047_wreckage.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Red_Wings_Airlines_Flight_9268",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "레드윙스 항공 9268편 추락 사고",
+     "description_ko": "2012년 러시아 항공 사고"
     },
     {
      "title": "M3 highway (Russia)",
      "description": "Road in Russia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/M3-RUS.svg/330px-M3-RUS.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/M3_highway_(Russia)",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "M3 고속도로 (러시아)",
+     "description_ko": "러시아의 도로"
     },
     {
      "title": "Vnukovo International Airport",
      "description": "International airport serving Moscow, Russia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Vnukovo_International_Airport_by_Sentinel-2%2C_2020-05-11_%28cropped%29.jpg/330px-Vnukovo_International_Airport_by_Sentinel-2%2C_2020-05-11_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Vnukovo_International_Airport",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "브누코보 국제공항",
+     "description_ko": "러시아 모스크바를 담당하는 국제공항"
     }
    ],
-   "text_ko": null
+   "text_ko": "러시아 모스크바의 브누코보 국제공항에서 투폴레프 Tu-204 여객기가 활주로를 이탈해 공항 울타리와 M3 고속도로 사이의 도랑에 추락하여 5명이 사망하고 3명이 중상을 입었다."
   },
   {
    "year": 2006,
@@ -676,11 +676,11 @@
      "description": "Loan from the US to the UK after World War II",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Signature_Anglo_American_loan_agreement_1945.jpg/330px-Signature_Anglo_American_loan_agreement_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Anglo-American_loan",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "영미 차관",
+     "description_ko": "제2차 세계 대전 이후 미국이 영국에 제공한 차관"
     }
    ],
-   "text_ko": null
+   "text_ko": "영국이 제2차 세계 대전 이후의 부채인 영미 차관을 상환 완료했다."
   },
   {
    "year": 2003,
@@ -691,11 +691,11 @@
      "description": "Extinct Uralic language from Russia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Akkala-SamiLanguageLocatorMap.svg/330px-Akkala-SamiLanguageLocatorMap.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Akkala_S%C3%A1mi",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아칼라사미어",
+     "description_ko": "러시아의 사멸한 우랄语족 언어"
     }
    ],
-   "text_ko": null
+   "text_ko": "아칼라사미어의 마지막 생존 화자가 사망하면서 이 언어가 사멸했다."
   },
   {
    "year": 1998,
@@ -706,19 +706,19 @@
      "description": "Members of the Communist Party of Kampuchea",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Democratic_Kampuchea.svg/330px-Flag_of_Democratic_Kampuchea.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Khmer_Rouge",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "크메르루주",
+     "description_ko": "캄푸치아 공산당원들"
     },
     {
      "title": "Cambodian genocide",
      "description": "1970s genocide of Cambodian citizens",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Skulls_from_the_killing_fields.jpg/330px-Skulls_from_the_killing_fields.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Cambodian_genocide",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "캄보디아 학살",
+     "description_ko": "1970년대 캄보디아 시민들에 대한 학살"
     }
    ],
-   "text_ko": null
+   "text_ko": "크메르루주 지도자들이 100만 명 이상의 목숨을 앗아간 캄보디아 학살에 대해 사과했다."
   },
   {
    "year": 1996,
@@ -729,27 +729,27 @@
      "description": "Country in Central America",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Flag_of_Guatemala.svg/330px-Flag_of_Guatemala.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Guatemala",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "과테말라",
+     "description_ko": "중앙아메리카의 국가"
     },
     {
      "title": "Guatemalan National Revolutionary Unity",
      "description": "Political party in Guatemala",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_the_Guatemalan_National_Revolutionary_Unity.svg/330px-Flag_of_the_Guatemalan_National_Revolutionary_Unity.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Guatemalan_National_Revolutionary_Unity",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "과테말라 민족혁명유니온",
+     "description_ko": "과테말라의 정당"
     },
     {
      "title": "Guatemalan Civil War",
      "description": "1960–1996 conflict",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Guatemala_collage_%2850%25_size%29.png/330px-Guatemala_collage_%2850%25_size%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Guatemalan_Civil_War",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "과테말라 내전",
+     "description_ko": "1960년~1996년 분쟁"
     }
    ],
-   "text_ko": null
+   "text_ko": "과테말라와 과테말라 민족혁명유니온 지도자들이 36년간의 내전을 종식하는 평화 협정에 서명했다."
   },
   {
    "year": 1994,
@@ -760,35 +760,35 @@
      "description": "1994 plane crash in Turkey",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Boeing_737-4Y0%2C_Turkish_Airlines_JP171975.jpg/330px-Boeing_737-4Y0%2C_Turkish_Airlines_JP171975.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Turkish_Airlines_Flight_278",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "터키항공 278편",
+     "description_ko": "1994년 튀르키예 항공 사고"
     },
     {
      "title": "Boeing 737 Classic",
      "description": "Single-aisle airliner family",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Classic_Colors_Southwest_Airlines_N648SW_Boeing_737-3H4_SJC.jpg/330px-Classic_Colors_Southwest_Airlines_N648SW_Boeing_737-3H4_SJC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Boeing_737_Classic",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "보잉 737 클래식",
+     "description_ko": "단일 통로 여객기 패밀리"
     },
     {
      "title": "Van Ferit Melen Airport",
      "description": "Airport in eastern Turkey",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Van_Ferit_Melen_Airport.jpg/330px-Van_Ferit_Melen_Airport.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Van_Ferit_Melen_Airport",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "반 페리트 멜렌 공항",
+     "description_ko": "튀르키예 동부의 공항"
     },
     {
      "title": "Van, Turkey",
      "description": "City in eastern Turkey",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ho%C5%9Fap_24_05_2010_Burg.jpg/330px-Ho%C5%9Fap_24_05_2010_Burg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Van%2C_Turkey",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "반 (튀르키예)",
+     "description_ko": "튀르키예 동부의 도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "튀르키예 반에 있는 반 페리트 멜렌 공항에 접근하던 터키항공 278편(보잉 737-400)이 추락하여 탑승객 76명 중 57명이 사망했다."
   },
   {
    "year": 1992,
@@ -799,11 +799,11 @@
      "description": "President of Brazil from 1990 to 1992",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Foto_oficial_do_presidente_Fernando_Collor_de_Melo._%2838405801411%29.jpg/330px-Foto_oficial_do_presidente_Fernando_Collor_de_Melo._%2838405801411%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Fernando_Collor_de_Mello",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "페르난두 콜로르 지 멜루",
+     "description_ko": "1990년부터 1992년까지의 브라질 대통령"
     }
    ],
-   "text_ko": null
+   "text_ko": "브라질의 대통령 페르난두 콜로르 지 멜루가 부패 혐의 속에서 사임을 시도했으나 탄핵당했다."
   },
   {
    "year": 1989,
@@ -814,19 +814,19 @@
      "description": "Last president of Czechoslovakia and first president of the Czech Republic (1936–2011)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Vaclav_Havel.jpg/330px-Vaclav_Havel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/V%C3%A1clav_Havel",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "바츨라프 하벨",
+     "description_ko": "체코슬로바키아의 마지막 대통령이자 초대 체코 대통령 (1936년~2011년)"
     },
     {
      "title": "Czechoslovakia",
      "description": "1918–1992 country in Central Europe",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/330px-Flag_of_the_Czech_Republic.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Czechoslovakia",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "체코슬로바키아",
+     "description_ko": "중앙유럽의 국가 (1918년~1992년)"
     }
    ],
-   "text_ko": null
+   "text_ko": "체코의 작가이자 철학자이며 반체제 인사였던 바츨라프 하벨이 공산주의 체제 붕괴 후 체코슬로바키아의 초대 대통령으로 선출되었다."
   },
   {
    "year": 1989,
@@ -837,27 +837,27 @@
      "description": "Japanese stock market index",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Nikkei_225%281970-%29.svg/330px-Nikkei_225%281970-%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Nikkei_225",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "닛케이 225",
+     "description_ko": "일본의 주가지수"
     },
     {
      "title": "Tokyo Stock Exchange",
      "description": "Stock exchange in Tokyo, Japan",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Tokyo_Stock_Exchange_Main_Building_%281988%29.jpg/330px-Tokyo_Stock_Exchange_Main_Building_%281988%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Tokyo_Stock_Exchange",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "도쿄 증권 거래소",
+     "description_ko": "일본 도쿄의 증권거래소"
     },
     {
      "title": "Japanese asset price bubble",
      "description": "Economic bubble in Japan from 1986 to 1991",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nikkei_225_Index.webp/330px-Nikkei_225_Index.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Japanese_asset_price_bubble",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "일본의 거품 경제",
+     "description_ko": "1986년부터 1991년까지 일본의 경제 버블"
     }
    ],
-   "text_ko": null
+   "text_ko": "도쿄 증권 거래소의 닛케이 225 지수가 사상 최고치인 장중 38,957.44와 종가 기준 38,915.87을 기록하며 일본의 거품 경제의 정점을 찍었다."
   },
   {
    "year": 1975,
@@ -880,7 +880,7 @@
      "description_ko": "미국 뉴욕시 퀸즈 이스트 엘름허스트에 위치한 공항"
     }
    ],
-   "text_ko": null
+   "text_ko": "뉴욕시의 라과디아 공항에서 폭탄이 폭발하여 11명이 사망하고 75명 이상이 부상당했다."
   },
   {
    "year": 1972,
@@ -891,43 +891,43 @@
      "description": "1972 aviation accident in Florida",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Eastern_Flight_401_wreckage_4.jpg/330px-Eastern_Flight_401_wreckage_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Eastern_Air_Lines_Flight_401",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "이스턴 항공 401편",
+     "description_ko": "1972년 플로리다 항공 사고"
     },
     {
      "title": "Lockheed L-1011 TriStar",
      "description": "American wide-body trijet airliner",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/11df_-_Delta_Air_Lines_Lockheed_L-1011_TriStar_1%3B_N1732D%40FLL%3B30.01.1998_%285016025629%29.jpg/330px-11df_-_Delta_Air_Lines_Lockheed_L-1011_TriStar_1%3B_N1732D%40FLL%3B30.01.1998_%285016025629%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Lockheed_L-1011_TriStar",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "록히드 L-1011 트라이스타",
+     "description_ko": "미국의 광동체 삼발이 여객기"
     },
     {
      "title": "Everglades",
      "description": "Flooded grassland in Florida, United States",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Everglades_Pa-Hay-Oke_Swamp.jpg/330px-Everglades_Pa-Hay-Oke_Swamp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Everglades",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "에버글레이즈",
+     "description_ko": "미국 플로리다주의 범람원 초원"
     },
     {
      "title": "Miami International Airport",
      "description": "Airport serving Miami, Florida, United States",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Aerial_view_of_Miami_International_Airport_in_2026.jpg/330px-Aerial_view_of_Miami_International_Airport_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Miami_International_Airport",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "마이애미 국제공항",
+     "description_ko": "미국 플로리다주 마이애미를 서비스하는 공항"
     },
     {
      "title": "Florida",
      "description": "U.S. state",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Flag_of_Florida.svg/330px-Flag_of_Florida.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Florida",
-     "title_ko": null,
+     "title_ko": "플로리다주",
      "description_ko": "미국의 주"
     }
    ],
-   "text_ko": null
+   "text_ko": "이스턴 항공 401편(록히드 L-1011 트라이스타)이 플로리다주 마이애미 국제공항에 접근하던 중 플로리다 에버글레이즈에 추락하여 탑승객 176명 중 101명이 사망했다."
   },
   {
    "year": 1940,
@@ -962,11 +962,11 @@
      "description": "Capital of England and the United Kingdom",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/330px-London_Skyline_%28125508655%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/London",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "런던",
+     "description_ko": "잉글랜드와 영국의 수도"
     }
    ],
-   "text_ko": null
+   "text_ko": "제2차 세계 대전: 런던 대화재 당시 독일 공군이 잉글랜드 런던에 소이탄을 투하하여 거의 200명의 민간인이 사망했다."
   },
   {
    "year": 1937,
@@ -977,27 +977,27 @@
      "description": "British dominion in Europe from 1922 to 1937",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/330px-Flag_of_Ireland.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Irish_Free_State",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아일랜드 자유국",
+     "description_ko": "1922년부터 1937년까지 유럽의 영연방 자치령"
     },
     {
      "title": "Republic of Ireland",
      "description": "Country in Northwestern Europe",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/330px-Flag_of_Ireland.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Republic_of_Ireland",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아일랜드",
+     "description_ko": "북서유럽의 국가"
     },
     {
      "title": "Constitution of Ireland",
      "description": "National democratic constitution",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e9/BunreachtHead.JPG/330px-BunreachtHead.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Constitution_of_Ireland",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아일랜드 헌법",
+     "description_ko": "국민 민주주의 헌법"
     }
    ],
-   "text_ko": null
+   "text_ko": "새로운 헌법의 채택과 함께 아일랜드 자유국이 아일랜드라는 새로운 국가로 대체되었다."
   },
   {
    "year": 1934,
@@ -1008,19 +1008,19 @@
      "description": "1922 pact by the Allies of WWI",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Washington_Naval_Treaty.jpg/330px-Washington_Naval_Treaty.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Washington_Naval_Treaty",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "워싱턴 해군 조약",
+     "description_ko": "제1차 세계 대전 연합국의 1922년 조약"
     },
     {
      "title": "London Naval Treaty",
      "description": "1930 international arms control treaty",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/London_Naval_Conference_1930.jpg/330px-London_Naval_Conference_1930.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/London_Naval_Treaty",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "런던 해군 조약",
+     "description_ko": "1930년 국제 군사 통제 조약"
     }
    ],
-   "text_ko": null
+   "text_ko": "일본이 1922년 워싱턴 해군 조약과 1930년 런던 해군 조약을 파기했다."
   },
   {
    "year": 1930,
@@ -1031,35 +1031,35 @@
      "description": "Islamic philosopher and poet (1877–1938)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Muhammad_Iqbal_in_1931.jpg/330px-Muhammad_Iqbal_in_1931.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Muhammad_Iqbal",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "무함마드 이크발",
+     "description_ko": "이슬람 철학자이자 시인 (1877년~1938년)"
     },
     {
      "title": "Prayagraj",
      "description": "Metropolis in Uttar Pradesh, India",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Allahabad_Montage_II_Dec_2014.jpg/330px-Allahabad_Montage_II_Dec_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Prayagraj",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "프라야그라지",
+     "description_ko": "인도 우타르프라데시주의 대도시"
     },
     {
      "title": "Two-nation theory",
      "description": "Indian political ideology",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Muslim_percent_1909.jpg/330px-Muslim_percent_1909.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Two-nation_theory",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "투국론",
+     "description_ko": "인도의 정치 이념"
     },
     {
      "title": "Pakistan",
      "description": "Country in South Asia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/330px-Flag_of_Pakistan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Pakistan",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "파키스탄",
+     "description_ko": "남아시아의 국가"
     }
    ],
-   "text_ko": null
+   "text_ko": "무함마드 이크발이 알라하바드 연설에서 투국론을 도입하고 파키스탄 건국에 대한 비전을 제시했다."
   },
   {
    "year": 1913,
@@ -1090,7 +1090,7 @@
      "description_ko": "세실 B. 드밀과 오스카 C. 아펠의 1914년 영화"
     }
    ],
-   "text_ko": null
+   "text_ko": "세실 B. 드밀이 헐리우드 최초의 장편 영화인 《스쿼 맨》의 촬영을 시작했다."
   },
   {
    "year": 1911,
@@ -1101,35 +1101,35 @@
      "description": "Country in East Asia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/330px-Flag_of_Mongolia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Mongolia",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "몽골",
+     "description_ko": "동아시아의 국가"
     },
     {
      "title": "Qing dynasty",
      "description": "Manchu-led dynasty of China (1644–1912)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Flag_of_China_%281889%E2%80%931912%29.svg/330px-Flag_of_China_%281889%E2%80%931912%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Qing_dynasty",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "청나라",
+     "description_ko": "만주족이 지배한 중국의 왕조 (1644년~1912년)"
     },
     {
      "title": "Bogd Khan",
      "description": "1911–1924 ruler of the Bogd Khanate of Mongolia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bogd_Khan_%281%29.jpg/330px-Bogd_Khan_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Bogd_Khan",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "복드 칸",
+     "description_ko": "몽골 복드 칸국의 통치자 (1911년~1924년)"
     },
     {
      "title": "List of Mongol rulers",
      "description": "",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Emperoryuandinastycollage.jpg/330px-Emperoryuandinastycollage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/List_of_Mongol_rulers",
-     "title_ko": null,
+     "title_ko": "몽골 군주 목록",
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "몽골이 청나라로부터 독립을 선언하고, 제8대 즈브춘담바 후툭투를 몽골의 카간으로 즉위시켰다."
   },
   {
    "year": 1890,
@@ -1148,8 +1148,8 @@
      "description": "Oglala Lakota area in South Dakota, US",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Pine_Ridge_Flag.svg/330px-Pine_Ridge_Flag.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Pine_Ridge_Indian_Reservation",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "파인리지 인디언 보호구역",
+     "description_ko": "미국 사우스다코타주의 오글라라 라코타 지역"
     },
     {
      "title": "Lakota people",
@@ -1164,11 +1164,11 @@
      "description": "United States Army cavalry regiment",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/7th_Cavalry_Regiment_%28USA%29.png/330px-7th_Cavalry_Regiment_%28USA%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/7th_Cavalry_Regiment",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "제7기병대",
+     "description_ko": "미국 육군 기병 연대"
     }
    ],
-   "text_ko": null
+   "text_ko": "운디드니 학살: 파인리지 인디언 보호구역에서 미국 제7기병대에 의해 300명의 라코타족이 살해당했다."
   },
   {
    "year": 1876,
@@ -1187,11 +1187,11 @@
      "description": "City in Ohio, US",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ashtabula_West_5th_Street.jpg/330px-Ashtabula_West_5th_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Ashtabula%2C_Ohio",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "애슈태빌라 (오하이오주)",
+     "description_ko": "미국 오하이오주의 도시"
     }
    ],
-   "text_ko": null
+   "text_ko": "오하이오주 애슈태빌라에서 애슈태빌라 철도 참사가 발생하여 64명이 부상당하고 92명이 사망했다."
   },
   {
    "year": 1874,
@@ -1202,8 +1202,8 @@
      "description": "Spanish general and politician (1831–1900)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/General_Arsenio_Mart%C3%ADnez_Campos_%281831-1900%29.jpg/330px-General_Arsenio_Mart%C3%ADnez_Campos_%281831-1900%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Arsenio_Mart%C3%ADnez_Campos",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아르세니오 마르티네스 캄포스",
+     "description_ko": "스페인의 장군이자 정치인 (1831년~1900년)"
     },
     {
      "title": "Sagunto",
@@ -1246,7 +1246,7 @@
      "description_ko": "남유럽과 서유럽의 국가"
     }
    ],
-   "text_ko": null
+   "text_ko": "사군토에서 마르티네스 캄포스 장군의 군사 쿠데타로 실패한 제1차 스페인 공화국이 막을 내리고 알폰소 왕자가 스페인 국왕으로 추대되면서 군주제가 복구되었다."
   },
   {
    "year": 1862,
