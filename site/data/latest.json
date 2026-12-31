@@ -1,14 +1,14 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T06:02:57Z",
+ "generated_at": "2026-12-31T10:22:58Z",
  "source": "Wikipedia (en) — On this day",
  "translation": {
   "models": [
    "gemini-2.5-flash"
   ],
-  "translated": 850,
+  "translated": 970,
   "total": 970,
-  "complete": false
+  "complete": true
  },
  "selected": [
   {
@@ -2991,7 +2991,7 @@
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9e/Flag_of_Japan.svg/330px-Flag_of_Japan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Japan",
      "title_ko": "일본",
-     "description_ko": null
+     "description_ko": "동아시아의 국가"
     }
    ],
    "text_ko": "엿새째 밤 (국제 기념일) 및 관련 기념 행사:\n오미소카 (일본)"
@@ -3005,19 +3005,19 @@
      "description": "Scottish celebration of New Year",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/EdinburghNYE.jpg/330px-EdinburghNYE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Hogmanay",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "호그머네이",
+     "description_ko": "스코틀랜드의 신년 축제"
     },
     {
      "title": "Scotland",
      "description": "Country within the United Kingdom",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Scotland.svg/330px-Flag_of_Scotland.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Scotland",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "스코틀랜드",
+     "description_ko": "영국의 구성국"
     }
    ],
-   "text_ko": null
+   "text_ko": "제야의 명절(국제 기념일) 및 관련 기념일:\n호그머네이 또는 '묵은해의 밤'의 첫날 (스코틀랜드)"
   },
   {
    "year": null,
@@ -3028,19 +3028,19 @@
      "description": "Period between 26 December and 6 January",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adoration_assisi.jpg/330px-Adoration_assisi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Twelve_Days_of_Christmas",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "크리스마스의 12일",
+     "description_ko": "12월 26일부터 1월 6사 사이의 기간"
     },
     {
      "title": "Western Christianity",
      "description": "Religious category of the Latin Church, Protestantism, and their derivatives",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Glenbeigh_St._James%27_Church_Nave_Triple_Window_Agnus_Dei_2012_09_09.jpg/330px-Glenbeigh_St._James%27_Church_Nave_Triple_Window_Agnus_Dei_2012_09_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Western_Christianity",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "서방 기독교",
+     "description_ko": "라틴 교회, 개신교 및 그 파생 교파들의 종교적 범주"
     }
    ],
-   "text_ko": null
+   "text_ko": "크리스마스의 12일 중 7일째 (서방 기독교)"
   },
   {
    "year": null,
@@ -3051,19 +3051,19 @@
      "description": "Unit of speech sounds",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Syllable",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "음절",
+     "description_ko": "말소리의 단위"
     },
     {
      "title": "Kwanzaa",
      "description": "Annual African-American celebration",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kwanzaa_Candles-Kinara.svg/330px-Kwanzaa_Candles-Kinara.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kwanzaa",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "콴자",
+     "description_ko": "연례 아프리카계 미국인 축제"
     }
    ],
-   "text_ko": null
+   "text_ko": "콴자의 여섯째이자 끝에서 둘째 날 (미국)"
   }
  ],
  "births": [
@@ -3080,7 +3080,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "라이언 플라밍고, 네덜란드 축구 선수"
   },
   {
    "year": 2002,
@@ -3095,7 +3095,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "소피아 라포르테자, 필리핀계 미국인 가수"
   },
   {
    "year": 2002,
@@ -3110,7 +3110,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "조 스캘리, 미국 축구 선수"
   },
   {
    "year": 2001,
@@ -3125,7 +3125,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "케이티 볼리네츠, 미국 테니스 선수"
   },
   {
    "year": 2000,
@@ -3140,7 +3140,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "알리샤 파크스, 미국 테니스 선수"
   },
   {
    "year": 1999,
@@ -3155,7 +3155,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "캘빈 배시, 이탈리아계 나이지리아 축구 선수"
   },
   {
    "year": 1999,
@@ -3170,7 +3170,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리프 데이비스, 영국의 축구 선수"
   },
   {
    "year": 1997,
@@ -3185,7 +3185,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "뤼도빅 블라스, 프랑스의 축구 선수"
   },
   {
    "year": 1997,
@@ -3200,7 +3200,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "캐머런 카터비커스, 영국계 미국인 축구 선수"
   },
   {
    "year": 1997,
@@ -3215,7 +3215,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "브라이트 오사이새뮤얼, 나이지리아 축구 선수"
   },
   {
    "year": 1996,
@@ -3230,7 +3230,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "호세 루이스 아르세가화이트사이드, 스페인계 미국인 미식축구 선수"
   },
   {
    "year": 1995,
@@ -3245,7 +3245,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "개비 더글러스, 미국의 체조 선수"
   },
   {
    "year": 1995,
@@ -3260,7 +3260,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에드먼드 섬너, 미국의 농구 선수"
   },
   {
    "year": 1992,
@@ -3275,7 +3275,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에이미 큐어, 오스트레일리아의 트랙 사이클 선수"
   },
   {
    "year": 1992,
@@ -3290,7 +3290,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "카를 크루다, 에스토니아의 자동차 경주 선수"
   },
   {
    "year": 1991,
@@ -3305,7 +3305,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "데니스 에베르베리, 스웨덴의 아이스하키 선수"
   },
   {
    "year": 1991,
@@ -3320,7 +3320,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제네, 토고의 축구 선수"
   },
   {
    "year": 1991,
@@ -3335,7 +3335,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "ND 스티븐슨, 미국의 만화가"
   },
   {
    "year": 1991,
@@ -3350,7 +3350,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "브랜던 테내브, 캐나다의 아이스하키 선수"
   },
   {
    "year": 1989,
@@ -3365,7 +3365,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "아이타카 료, 일본의 킥복싱 선수이자 프로 레슬러"
   },
   {
    "year": 1989,
@@ -3380,7 +3380,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "켈빈 에레라, 도미니카 공화국의 야구 선수"
   },
   {
    "year": 1988,
@@ -3395,7 +3395,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "미할 제피크, 체코의 아이스하키 선수"
   },
   {
    "year": 1987,
@@ -3410,7 +3410,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "자바리스 크리튼튼, 미국의 농구 선수"
   },
   {
    "year": 1987,
@@ -3425,7 +3425,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "세이두 둠비아, 코트디부아르의 축구 선수"
   },
   {
    "year": 1987,
@@ -3440,7 +3440,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "대니 홀라, 네덜란드의 축구 선수"
   },
   {
    "year": 1987,
@@ -3455,7 +3455,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "니콜리치 네마냐, 헝가리의 축구 선수"
   },
   {
    "year": 1986,
@@ -3470,7 +3470,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "네이트 프레이먼, 미국의 야구 선수"
   },
   {
    "year": 1986,
@@ -3485,7 +3485,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "케이드 스노든, 오스트레일리아의 럭 리그 선수"
   },
   {
    "year": 1985,
@@ -3500,7 +3500,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "조너선 호턴, 미국의 체조 선수"
   },
   {
    "year": 1985,
@@ -3515,7 +3515,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "얀 스밋, 네덜란드의 가수 겸 텔레비전 진행자"
   },
   {
    "year": 1984,
@@ -3530,7 +3530,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "코리 크로퍼드, 캐나다의 아이스하키 선수"
   },
   {
    "year": 1984,
@@ -3545,7 +3545,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "벤 해넌트, 오스트레일리아의 럭비 리그 선수"
   },
   {
    "year": 1984,
@@ -3560,7 +3560,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에드가르 루고, 멕시코의 축구 선수"
   },
   {
    "year": 1984,
@@ -3575,7 +3575,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "캘빈 졸라, 콩고민주공화국의 축구 선수"
   },
   {
    "year": 1983,
@@ -3590,7 +3590,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "야나 베셀라, 체코의 농구 선수"
   },
   {
    "year": 1982,
@@ -3605,7 +3605,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "훌리오 데파울라, 도미니카 공화국의 야구 선수"
   },
   {
    "year": 1982,
@@ -3620,7 +3620,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "크레이그 고든, 스코틀랜드의 축구 선수"
   },
   {
    "year": 1982,
@@ -3635,7 +3635,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "루크 쉔셔, 오스트레일리아의 농구 선수"
   },
   {
    "year": 1982,
@@ -3650,7 +3650,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "더 로켓 서머, 미국의 싱어송라이터이자 기타리스트 및 프로듀서"
   },
   {
    "year": 1981,
@@ -3665,7 +3665,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제이슨 캠벨, 미국의 미식축구 선수"
   },
   {
    "year": 1981,
@@ -3680,7 +3680,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "프란시스코 가르시아, 도미니카 공화국의 농구 선수"
   },
   {
    "year": 1981,
@@ -3695,7 +3695,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "매슈 파블리치, 오스트레일리아의 축구 선수"
   },
   {
    "year": 1981,
@@ -3710,7 +3710,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마거릿 심프슨, 가나의 7종 경기 선수"
   },
   {
    "year": 1980,
@@ -3725,7 +3725,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제시 칼슨, 미국의 야구 선수"
   },
   {
    "year": 1980,
@@ -3740,7 +3740,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "맷 크로스, 미국의 프로 레슬러"
   },
   {
    "year": 1980,
@@ -3755,7 +3755,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리치 매코우, 뉴질랜드의 럭비 선수"
   },
   {
    "year": 1980,
@@ -3770,7 +3770,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "카르스텐 슐랑겐, 독일의 육상 선수"
   },
   {
    "year": 1979,
@@ -3785,7 +3785,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "폴 오닐, 영국의 자동차 경주 선수"
   },
   {
    "year": 1979,
@@ -3800,7 +3800,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제프 월드스트라이커, 미국의 변호사 겸 정치인"
   },
   {
    "year": 1979,
@@ -3815,7 +3815,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리키 휘틀, 영국의 배우"
   },
   {
    "year": 1977,
@@ -3830,7 +3830,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "와르디 알파로, 코스타리카의 축구 선수이자 코치"
   },
   {
    "year": 1976,
@@ -3845,7 +3845,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "루이스 카레이라, 포르투갈의 모터사이클 선수 (2012년 사망)"
   },
   {
    "year": 1976,
@@ -3860,7 +3860,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "매슈 호가드, 영국의 크리켓 선수"
   },
   {
    "year": 1975,
@@ -3875,7 +3875,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "라미 알랑코, 핀란드의 아이스하키 선수"
   },
   {
    "year": 1975,
@@ -3890,7 +3890,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "토니 쿠이바스토, 핀란드의 축구 선수이자 코치"
   },
   {
    "year": 1975,
@@ -3905,7 +3905,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "롭 펜더스, 네덜란드의 축구 선수"
   },
   {
    "year": 1975,
@@ -3920,7 +3920,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "잔데르 스훗헌스, 네덜란드의 육상 선수"
   },
   {
    "year": 1974,
@@ -3935,7 +3935,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "조 애버크롬비, 영국의 판타지 소설가"
   },
   {
    "year": 1974,
@@ -3950,7 +3950,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마리오 아에르츠, 벨기에의 사이클 선수"
   },
   {
    "year": 1974,
@@ -3965,7 +3965,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "토니 카나안, 브라질의 자동차 경주 선수"
   },
   {
    "year": 1974,
@@ -3980,7 +3980,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "라이언 사코다, 일본계 미국인 프로 레슬러 겸 트레이너"
   },
   {
    "year": 1973,
@@ -3995,7 +3995,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "섀넌 앤더슨, 미국의 농구 선수"
   },
   {
    "year": 1973,
@@ -4010,7 +4010,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "맬컴 미들턴, 스코틀랜드의 싱어송라이터 겸 기타리스트"
   },
   {
    "year": 1973,
@@ -4025,7 +4025,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "커티스 마이든, 캐나다의 수영 선수"
   },
   {
    "year": 1972,
@@ -4040,7 +4040,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "그레고리 쿠페, 프랑스의 축구 선수"
   },
   {
    "year": 1972,
@@ -4055,7 +4055,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스코트 맨리, 스코틀랜드의 유튜브 크리에이터"
   },
   {
    "year": 1971,
@@ -4070,7 +4070,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "브렌트 배리, 미국의 농구 선수 겸 스포츠 해설가"
   },
   {
    "year": 1971,
@@ -4085,7 +4085,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에스테반 로아이사, 멕시코의 야구 선수"
   },
   {
    "year": 1971,
@@ -4100,7 +4100,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "히스 슐러, 미국의 미식축구 선수 겸 정치인"
   },
   {
    "year": 1970,
@@ -4115,7 +4115,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "조르장, 브라질의 축구 선수"
   },
   {
    "year": 1970,
@@ -4130,7 +4130,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "대니 맥나마라, 영국의 싱어송라이터"
   },
   {
    "year": 1970,
@@ -4145,7 +4145,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "카를로스 모랄레스 킨타나, 스페인계 덴마크인 건축가 겸 세일러"
   },
   {
    "year": 1970,
@@ -4160,7 +4160,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "브라이언 러셀, 미국의 농구 선수"
   },
   {
    "year": 1968,
@@ -4175,7 +4175,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "게리 디, 캐나다의 코미디언, 배우 겸 시나리오 작가"
   },
   {
    "year": 1968,
@@ -4190,7 +4190,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "주노 디아스, 도미니카 공화국 출신의 미국 소설가, 단편 소설가 겸 수필가"
   },
   {
    "year": 1967,
@@ -4205,7 +4205,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "폴 맥그리거, 오스트레일리아의 럭비 리그 선수 겸 코치"
   },
   {
    "year": 1965,
@@ -4220,7 +4220,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "토니 도리고, 호주계 영국인 축구 선수 겸 스포츠 해설가"
   },
   {
    "year": 1965,
@@ -4235,7 +4235,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "쥘리 두세, 캐나다의 만화가 겸 작가"
   },
   {
    "year": 1965,
@@ -4250,7 +4250,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "락스만 시바라마크리슈난, 인도 크리켓 선수"
   },
   {
    "year": 1964,
@@ -4265,7 +4265,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "윈스턴 벤저민, 앤티가 바부다의 크리켓 선수"
   },
   {
    "year": 1964,
@@ -4280,7 +4280,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마이클 맥도널드, 미국의 코미디언, 배우 겸 감독"
   },
   {
    "year": 1962,
@@ -4295,7 +4295,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "타이론 코빈, 미국의 농구 선수 겸 코치"
   },
   {
    "year": 1962,
@@ -4310,7 +4310,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "크리스 핼럼, 영국계 웨일스인 수영 선수이자 휠체어 경주 선수 (2013년 사망)"
   },
   {
    "year": 1962,
@@ -4325,7 +4325,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제니퍼 히그돈, 미국의 작곡가"
   },
   {
    "year": 1961,
@@ -4340,7 +4340,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "릭 아길레라, 미국의 야구 선수 겸 코치"
   },
   {
    "year": 1961,
@@ -4355,7 +4355,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제러미 헤이우드, 영국의 경제학자 겸 공무원 (2018년 사망)"
   },
   {
    "year": 1961,
@@ -4370,7 +4370,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "니나 리, 홍콩의 배우"
   },
   {
    "year": 1961,
@@ -4385,7 +4385,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "파비안 니시에자, 아르헨티나계 미국인 만화 작가 겸 편집자"
   },
   {
    "year": 1960,
@@ -4400,7 +4400,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스티브 브루스, 영국의 축구 선수 겸 감독"
   },
   {
    "year": 1959,
@@ -4415,7 +4415,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "리베리스 안드리초스, 그리스의 농구 선수"
   },
   {
    "year": 1959,
@@ -4430,7 +4430,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "발 킬머, 미국의 배우 (2025년 사망)"
   },
   {
    "year": 1959,
@@ -4445,7 +4445,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "필 클라인, 미국의 변호사 겸 정치인"
   },
   {
    "year": 1959,
@@ -4460,7 +4460,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "바론 와카, 나우루의 작곡가 겸 정치인, 제14대 나우루 대통령"
   },
   {
    "year": 1959,
@@ -4475,7 +4475,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "폴 웨스터버그, 미국의 음악가, 가수 겸 작사가"
   },
   {
    "year": 1958,
@@ -4490,7 +4490,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제프 마시, 오스트레일리아의 크리켓 선수 겸 코치"
   },
   {
    "year": 1956,
@@ -4505,7 +4505,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "로버트 굿윌, 영국의 농부 겸 정치인"
   },
   {
    "year": 1956,
@@ -4520,7 +4520,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "헬마 크노르샤이트, 독일의 포환던지기 선수"
   },
   {
    "year": 1956,
@@ -4535,7 +4535,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "스티브 루드, 미국의 작가 겸 삽화가"
   },
   {
    "year": 1955,
@@ -4550,7 +4550,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "풀라 니콜라오 풀라, 제9대 아메리칸사모아 지사"
   },
   {
    "year": 1954,
@@ -4565,7 +4565,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "앨릭스 새먼드, 스코틀랜드의 경제학자 겸 정치인 (2024년 사망)"
   },
   {
    "year": 1954,
@@ -4580,7 +4580,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "헤르만 틸케, 독일의 자동차 경주 선수, 건축가 겸 엔지니어"
   },
   {
    "year": 1953,
@@ -4595,7 +4595,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "제인 배들러, 미국의 배우"
   },
   {
    "year": 1952,
@@ -4610,7 +4610,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "본 존스, 뉴질랜드의 수학자 겸 대학교수 (2020년 사망)"
   },
   {
    "year": 1952,
@@ -4625,7 +4625,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "장피에르 리브, 프랑스의 럭비 선수, 화가 겸 조각가"
   },
   {
    "year": 1951,
@@ -5049,7 +5049,7 @@
   },
   {
    "year": 1937,
-   "text": "Tess Jaray, Austrian-English painter and educator",
+   "text": "Tess Jaray, Austrian-English painter and educator (died 2026)",
    "pages": [
     {
      "title": "Tess Jaray",
@@ -5060,7 +5060,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": "테스 자라이, 오스트리아-영국의 화가 겸 교육자"
+   "text_ko": "테스 자레이, 오스트리아계 영국의 화가이자 교육자 (2026년 사망)"
   },
   {
    "year": 1934,
