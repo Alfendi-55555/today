@@ -1,14 +1,14 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T06:36:04Z",
+ "generated_at": "2027-01-01T10:48:12Z",
  "source": "Wikipedia (en) — On this day",
  "translation": {
   "models": [
    "gemini-2.5-flash"
   ],
-  "translated": 1207,
-  "total": 1327,
-  "complete": false
+  "translated": 1331,
+  "total": 1331,
+  "complete": true
  },
  "selected": [
   {
@@ -4534,16 +4534,16 @@
      "description": "Roman emperor from AD 98 to 117",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Traianus_Glyptothek_Munich_72.jpg/330px-Traianus_Glyptothek_Munich_72.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Trajan",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "트라야누스",
+     "description_ko": "서기 98년부터 117년까지 재위한 로마 황제"
     },
     {
      "title": "Roman consul",
      "description": "Political office in ancient Rome",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Roman_SPQR_banner.svg/330px-Roman_SPQR_banner.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Roman_consul",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "로마 집정관",
+     "description_ko": "고대 로마의 정치직"
     }
    ],
    "text_ko": "로마 황제 트라야누스의 6번째 집정관 임기 시작과 함께 그의 임석 하에 트라야누스 포룸이 개장된다."
@@ -4557,11 +4557,27 @@
      "description": "Calendar year",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/AD_89",
-     "title_ko": null,
+     "title_ko": "서기 89년",
      "description_ko": "달력 연도"
+    },
+    {
+     "title": "Lucius Antonius Saturninus",
+     "description": "1st-century AD Roman governor, general and usurper",
+     "thumbnail": null,
+     "url": "https://en.wikipedia.org/wiki/Lucius_Antonius_Saturninus",
+     "title_ko": "루키우스 안토니우스 사투르니누스",
+     "description_ko": "1세기 로마의 총독이자 장군이자 찬탈자"
+    },
+    {
+     "title": "Domitian",
+     "description": "Roman emperor from AD 81 to 96",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Domiziano_da_collezione_albani%2C_fine_del_I_sec._dc._02.JPG/330px-Domiziano_da_collezione_albani%2C_fine_del_I_sec._dc._02.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "url": "https://en.wikipedia.org/wiki/Domitian",
+     "title_ko": "도미티아누스",
+     "description_ko": "서기 81년부터 96년까지 재위한 로마 황제"
     }
    ],
-   "text_ko": null
+   "text_ko": "오르비스 테라룸의 로마 상급 게르마니아 총독 루키우스 안토니우스 사투르니누스가 도미티아누스 황제에 반대하여 반란을 일으키다."
   },
   {
    "year": -42,
@@ -4572,19 +4588,19 @@
      "description": "Political institution in ancient Rome",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png/330px-Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Roman_Senate",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "로마 원로원",
+     "description_ko": "고대 로마의 정치 제도"
     },
     {
      "title": "Julius Caesar",
      "description": "Roman general and dictator (100–44 BC)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Retrato_de_Julio_C%C3%A9sar_%2826724093101%29_%28cropped%29.jpg/330px-Retrato_de_Julio_C%C3%A9sar_%2826724093101%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Julius_Caesar",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "율리우스 카이사르",
+     "description_ko": "로마의 장군이자 독재관 (기원전 100년~44년)"
     }
    ],
-   "text_ko": null
+   "text_ko": "로마 원로원이 사후에 율리우스 카이사르를 신격화하다."
   },
   {
    "year": -45,
@@ -4595,11 +4611,11 @@
      "description": "Solar calendar",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Retrato_de_Julio_C%C3%A9sar_%2826724093101%29_%28cropped%29.jpg/330px-Retrato_de_Julio_C%C3%A9sar_%2826724093101%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Julian_calendar",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "율리우스력",
+     "description_ko": "태양력"
     }
    ],
-   "text_ko": null
+   "text_ko": "율리우스력이 로마 공화국의 민사력으로 발효되어 1월 1일을 새해의 새로운 날짜로 정하다."
   },
   {
    "year": -104,
@@ -4610,35 +4626,35 @@
      "description": "Roman general and statesman (c. 157–86 BC)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/RRC_326.1_Gaius_Fundanius_depicting_Gaius_Marius_triumphator.png/330px-RRC_326.1_Gaius_Fundanius_depicting_Gaius_Marius_triumphator.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Gaius_Marius",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "가이우스 마리우스",
+     "description_ko": "로마의 장군이자 정치가 (기원전 157년경~86년)"
     },
     {
      "title": "Roman triumph",
      "description": "Ancient Roman ceremony of military success",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bas_relief_from_Arch_of_Marcus_Aurelius_triumph_chariot_from_Roma_Project.jpg/330px-Bas_relief_from_Arch_of_Marcus_Aurelius_triumph_chariot_from_Roma_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Roman_triumph",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "로마 개선식",
+     "description_ko": "고대 로마의 군사적 성공 기념 행사"
     },
     {
      "title": "Jugurthine War",
      "description": "2nd-century BC war between the Kingdom of Numidia and the Roman Republic",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sulla_Coin2.jpg/330px-Sulla_Coin2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Jugurthine_War",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "유구르타 전쟁",
+     "description_ko": "기원전 2세기 누미디아 왕국과 로마 공화국 사이의 전쟁"
     },
     {
      "title": "Gaius Flavius Fimbria (consul 104 BC)",
      "description": "Roman consul 104 BCE",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Gaius_Flavius_Fimbria_(consul_104_BC)",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "가이우스 플라비우스 핌브리아 (기원전 104년 집정관)",
+     "description_ko": "기원전 104년 로마 집정관"
     }
    ],
-   "text_ko": null
+   "text_ko": "가이우스 마리우스가 가이우스 플라비우스 핌브리아와 함께 집정관 임기를 시작한 같은 날 유구르타 전쟁에서의 승리로 개선식을 거두다."
   },
   {
    "year": -153,
@@ -4649,11 +4665,11 @@
      "description": "Political office in ancient Rome",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Roman_SPQR_banner.svg/330px-Roman_SPQR_banner.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Roman_consul",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "로마 집정관",
+     "description_ko": "고대 로마의 정치직"
     }
    ],
-   "text_ko": null
+   "text_ko": "로마 집정관들이 처음으로 1월 1일에 임기를 시작하다."
   }
  ],
  "holidays": [
@@ -4666,19 +4682,19 @@
      "description": "Christian bishop, theologian, and saint (330-379)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Basil_of_Caesarea.jpg/330px-Basil_of_Caesarea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Basil_of_Caesarea",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "카이사레아의 바실리오",
+     "description_ko": "기독교 주교, 신학자, 성인 (330년~379년)"
     },
     {
      "title": "Eastern Orthodox Church",
      "description": "Second-largest Christian church",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/St._George%27s_Cathedral_2022_%286%29.jpg/330px-St._George%27s_Cathedral_2022_%286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Eastern_Orthodox_Church",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "동정교회",
+     "description_ko": "두 번째로 큰 기독교 교회"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n대바실리오 (동정교회)"
   },
   {
    "year": null,
@@ -4689,16 +4705,16 @@
      "description": "Feast of the Christian liturgical year",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Lublin%2Cop%2Cihs%2Cchapel.jpg/330px-Lublin%2Cop%2Cihs%2Cchapel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Feast_of_the_Holy_Name_of_Jesus",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "예수의 거룩한 이름 축일",
+     "description_ko": "기독교 전례력의 축일"
     },
     {
      "title": "Anglican Communion",
      "description": "International Christian communion",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Canterbury-cathedral-wyrdlight.jpg/330px-Canterbury-cathedral-wyrdlight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Anglican_Communion",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "성공회",
+     "description_ko": "국제적인 기독교 연합체"
     },
     {
      "title": "Lutheranism",
@@ -4709,7 +4725,7 @@
      "description_ko": "마르틴 루터의 종교개혁에 뿌리를 둔 주요 개신교 분파"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n예수 할례 축일\n예수의 거룩한 이름 축일 (성공회, 루터교)"
   },
   {
    "year": null,
@@ -4720,11 +4736,11 @@
      "description": "5th and 6th-century Bishop of Ruspe and saint",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Fulgentius_von_Ruspe_17Jh.jpg/330px-Fulgentius_von_Ruspe_17Jh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Fulgentius_of_Ruspe",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "루스페의 풀겐티우스",
+     "description_ko": "5세기 및 6세기의 루스페 주교이자 성인"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n루스페의 풀겐티우스"
   },
   {
    "year": null,
@@ -4735,11 +4751,11 @@
      "description": "17th and 18th-century Italian Roman Catholic cardinal and saint",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Cardinale_Giuseppe_Maria_Tomasi.jpg/330px-Cardinale_Giuseppe_Maria_Tomasi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Giuseppe_Maria_Tomasi",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "주세페 마리아 토마시",
+     "description_ko": "17세기 및 18세기의 이탈리아 로마 가톨릭 추기경이자 성인"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n주세페 마리아 토마시"
   },
   {
    "year": null,
@@ -4750,11 +4766,11 @@
      "description": "Annual celebration by the Catholic Church",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Black_Peace_Dove.svg/330px-Black_Peace_Dove.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/World_Day_of_Peace",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "세계 평화의 날",
+     "description_ko": "가톨릭교회의 연례 기념일"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n천주의 성모 마리아 대축일 및 관련 기념일:\n세계 평화의 날"
   },
   {
    "year": null,
@@ -4765,11 +4781,11 @@
      "description": "Czech Catholic philanthropist and saint (c. 1220–1252)",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Saint_Zdislava_Berka_%28cropped%29.jpg/330px-Saint_Zdislava_Berka_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Zdislava_Berka",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "즈디슬라바 베르카",
+     "description_ko": "체코의 가톨릭 자선가이자 성인 (1220년경~1252년)"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n즈디슬라바 베르카"
   },
   {
    "year": null,
@@ -4780,11 +4796,11 @@
      "description": "Polish saint",
      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Zygmunt_Gorazdowski_%281845-1920%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
      "url": "https://en.wikipedia.org/wiki/Zygmunt_Gorazdowski",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "지그문트 고라즈돕스키",
+     "description_ko": "폴란드 성인"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n지그문트 고라즈돕스키"
   },
   {
    "year": null,
@@ -4795,11 +4811,11 @@
      "description": "Day in the Eastern Orthodox liturgical calendar",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Menaion_icon_%2817_c.%2C_TsAK%29_-_January.jpg/330px-Menaion_icon_%2817_c.%2C_TsAK%29_-_January.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/January_1_(Eastern_Orthodox_liturgics)",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "1월 1일 (동정교회 전례)",
+     "description_ko": "동정교회 전례력의 날"
     }
    ],
-   "text_ko": null
+   "text_ko": "기독교 축일:\n1월 1일 (동정교회 전례)"
   },
   {
    "year": null,
@@ -4810,19 +4826,19 @@
      "description": "Annual African-American celebration",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kwanzaa_Candles-Kinara.svg/330px-Kwanzaa_Candles-Kinara.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Kwanzaa",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "콴자",
+     "description_ko": "연례 아프리카계 미국인 기념 행사"
     },
     {
      "title": "African Americans",
      "description": "Ethnic and cultural group in the United States",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Black_Americans_2020_County.png/330px-Black_Americans_2020_County.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/African_Americans",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "아프리카계 미국인",
+     "description_ko": "미국의 민족 및 문화 집단"
     }
    ],
-   "text_ko": null
+   "text_ko": "콴자의 마지막 날 (아프리카계 미국인)"
   },
   {
    "year": null,
@@ -4833,19 +4849,19 @@
      "description": "Period between 26 December and 6 January",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adoration_assisi.jpg/330px-Adoration_assisi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Twelve_Days_of_Christmas",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "크리스마스 12일",
+     "description_ko": "12월 26일부터 1월 6일 사이의 기간"
     },
     {
      "title": "Western Christianity",
      "description": "Religious category of the Latin Church, Protestantism, and their derivatives",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Glenbeigh_St._James%27_Church_Nave_Triple_Window_Agnus_Dei_2012_09_09.jpg/330px-Glenbeigh_St._James%27_Church_Nave_Triple_Window_Agnus_Dei_2012_09_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Western_Christianity",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "서방 기독교",
+     "description_ko": "라틴 교회, 개신교 및 그 파생 교파들의 종교적 범주"
     }
    ],
-   "text_ko": null
+   "text_ko": "크리스마스 12일 중 8일째 되는 날 (서방 기독교)"
   },
   {
    "year": null,
@@ -4856,11 +4872,11 @@
      "description": "US day of peace and sharing",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Global_Family_Day",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "세계 가족의 날",
+     "description_ko": "미국의 평화와 나눔의 날"
     }
    ],
-   "text_ko": null
+   "text_ko": "세계 가족의 날"
   },
   {
    "year": null,
@@ -4871,19 +4887,19 @@
      "description": "Annual observance in Montserrat",
      "thumbnail": null,
      "url": "https://en.wikipedia.org/wiki/Jump-up_Day",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "점업 데이",
+     "description_ko": "몬트세랫의 연례 기념일"
     },
     {
      "title": "Montserrat",
      "description": "British Overseas Territory in the Caribbean",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Montserrat.svg/330px-Flag_of_Montserrat.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Montserrat",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "몬트세랫",
+     "description_ko": "카리브해의 영국 해외 영토"
     }
    ],
-   "text_ko": null
+   "text_ko": "점업 데이 (몬트세랫)"
   },
   {
    "year": null,
@@ -4894,11 +4910,11 @@
      "description": "Traditional holiday",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Kadomatsu_M1181.jpg/330px-Kadomatsu_M1181.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Japanese_New_Year",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "일본의 설",
+     "description_ko": "전통 명절"
     }
    ],
-   "text_ko": null
+   "text_ko": "새해 첫날 (그레고력)\n일본의 설"
   },
   {
    "year": null,
@@ -4909,19 +4925,19 @@
      "description": "New Year celebrations in post-Soviet countries",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Moscow%27s_christmas_markets_December_2013_15.jpg/330px-Moscow%27s_christmas_markets_December_2013_15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Novy_God",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "노비 고드",
+     "description_ko": "소련 해체 국가들의 새해 축하 행사"
     },
     {
      "title": "Russia",
      "description": "Country in Eastern Europe and North Asia",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f3/Flag_of_Russia.svg/330px-Flag_of_Russia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Russia",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "러시아",
+     "description_ko": "동유럽과 북아시아에 있는 국가"
     }
    ],
-   "text_ko": null
+   "text_ko": "새해 첫날 (그레고력)\n노비 고드 (러시아)"
   },
   {
    "year": null,
@@ -4932,11 +4948,11 @@
      "description": "Water event held in the winter",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Polar_Bear_Plunge_in_the_water.jpg/330px-Polar_Bear_Plunge_in_the_water.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Polar_bear_plunge",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "북극곰 플런지",
+     "description_ko": "겨울에 열리는 수중 행사"
     }
    ],
-   "text_ko": null
+   "text_ko": "북극곰 수영의 날"
   },
   {
    "year": null,
@@ -4947,11 +4963,11 @@
      "description": "Observance for when works enter the public domain",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_PDD_2027.svg/330px-Logo_PDD_2027.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Public_Domain_Day",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "퍼블릭 도메인의 날",
+     "description_ko": "저작물이 퍼블릭 도메인이 되는 것을 기념하는 날"
     }
    ],
-   "text_ko": null
+   "text_ko": "퍼블릭 도메인의 날 (여러 국가)"
   },
   {
    "year": null,
@@ -4962,8 +4978,8 @@
      "description": "1959 flight of Batista during the Cuban Revolution",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Habana_entrance_Fidel_and_Huber_Matos.jpg/330px-Habana_entrance_Fidel_and_Huber_Matos.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Triumph_of_the_Revolution",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "혁명 승리의 날",
+     "description_ko": "쿠바 혁명 중 바티스타의 1959년 도피"
     },
     {
      "title": "Cuba",
@@ -4974,7 +4990,7 @@
      "description_ko": "카리브해의 국가"
     }
    ],
-   "text_ko": null
+   "text_ko": "혁명 승리의 날 (쿠바)"
   },
   {
    "year": null,
@@ -4985,27 +5001,27 @@
      "description": "Christian Marian feast day",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Prayer_Mother_Mary.jpg/330px-Prayer_Mother_Mary.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Solemnity_of_Mary%2C_Mother_of_God",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "천주의 성모 마리아 대축일",
+     "description_ko": "기독교의 성모 마리아 축일"
     },
     {
      "title": "Public holiday",
      "description": "General holiday established by law",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Frecce_Tricolori_2022.jpg/330px-Frecce_Tricolori_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Public_holiday",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "공휴일",
+     "description_ko": "법률로 제정된 일반 휴일"
     },
     {
      "title": "Vatican City",
      "description": "Enclaved Holy See's independent city-state",
      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_%282023%E2%80%93present%29.svg/330px-Flag_of_Vatican_City_%282023%E2%80%93present%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Vatican_City",
-     "title_ko": null,
-     "description_ko": null
+     "title_ko": "바티칸 시국",
+     "description_ko": "로마 교황청의 독립된 영토 내 도시 국가"
     }
    ],
-   "text_ko": null
+   "text_ko": "천주의 성모 마리아 대축일 (바티칸 시국의 공휴일)"
   }
  ],
  "births": [
@@ -5022,7 +5038,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "이안 수비아브레, 아르헨티나의 축구 선수"
   },
   {
    "year": 2004,
@@ -5037,7 +5053,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "라민 카마라, 세네갈의 축구 선수"
   },
   {
    "year": 2003,
@@ -5052,7 +5068,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "다리야 트룹니코바, 러시아의 리듬 체조 선수"
   },
   {
    "year": 2002,
@@ -5067,7 +5083,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "시몬 아딩라, 코트디부아르의 축구 선수"
   },
   {
    "year": 2001,
@@ -5082,7 +5098,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "앵거리 라이스, 오스트레일리아의 배우"
   },
   {
    "year": 2001,
@@ -5097,7 +5113,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "윈터, 대한민국의 가수"
   },
   {
    "year": 2000,
@@ -5112,7 +5128,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "니콜라스 퀸, 독일의 축구 선수"
   },
   {
    "year": 2000,
@@ -5127,7 +5143,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "아이스 스파이스, 미국의 래퍼"
   },
   {
    "year": 1999,
@@ -5142,7 +5158,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "토마스 찬칼라이, 아르헨티나의 축구 선수"
   },
   {
    "year": 1999,
@@ -5157,7 +5173,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "아즈미 코위무라마도니, 인도네시아 출신 아제르바이잔의 배드민턴 선수"
   },
   {
    "year": 1998,
@@ -5172,7 +5188,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "크리스티나 부크샤, 몰도바 출신 스페인의 테니스 선수"
   },
   {
    "year": 1998,
@@ -5187,7 +5203,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에드우인 세트레, 콜롬비아의 축구 선수"
   },
   {
    "year": 1998,
@@ -5202,7 +5218,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "에녹 음웨푸, 잠비아의 축구 선수"
   },
   {
    "year": 1998,
@@ -5217,7 +5233,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "프랭크 오니예카, 나이지리아의 축구 선수"
   },
   {
    "year": 1997,
@@ -5232,7 +5248,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "노아 카한, 미국의 싱어송라이터"
   },
   {
    "year": 1997,
@@ -5247,7 +5263,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "키건 힙그레이브, 오스트레일리아의 럭비 리그 선수"
   },
   {
    "year": 1997,
@@ -5262,7 +5278,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "곤살로 몬티엘, 아르헨티나의 축구 선수"
   },
   {
    "year": 1996,
@@ -5277,7 +5293,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "안드레아스 페레이라, 브라질의 축구 선수"
   },
   {
    "year": 1996,
@@ -5292,7 +5308,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마흐무드 다후드, 독일의 축구 선수"
   },
   {
    "year": 1996,
@@ -5307,7 +5323,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "마티아스 옌센, 덴마크의 축구 선수"
   },
   {
    "year": 1995,
@@ -5322,7 +5338,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "사르다르 아즈문, 이란의 축구 선수"
   },
   {
    "year": 1995,
@@ -5337,7 +5353,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "파피, 미국의 가수이자 유튜브 크리에이터"
   },
   {
    "year": 1994,
@@ -5352,7 +5368,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "브렌던 엘리엇, 오스트레일리아의 럭비 리그 선수"
   },
   {
    "year": 1994,
@@ -5367,7 +5383,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "라몬테 웨이드 주니어, 미국의 야구 선수"
   },
   {
    "year": 1993,
@@ -5382,7 +5398,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "래리 낸스 주니어, 미국의 농구 선수"
   },
   {
    "year": 1993,
@@ -5397,7 +5413,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "압둘라예 두쿠레, 말리의 축구 선수"
   },
   {
    "year": 1992,
@@ -5412,7 +5428,7 @@
      "description_ko": null
     }
    ],
-   "text_ko": null
+   "text_ko": "너새니얼 페테루, 뉴질랜드의 럭비 리그 선수"
   },
   {
    "year": 1992,
@@ -6648,7 +6664,7 @@
     {
      "title": "Governor of New Mexico",
      "description": "Head of government of the U.S. state of New Mexico",
-     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Michelle_Lujan_Grisham_official_photo_%28cropped_2%29.jpg/330px-Michelle_Lujan_Grisham_official_photo_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Seal_of_New_Mexico.svg/330px-Seal_of_New_Mexico.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "url": "https://en.wikipedia.org/wiki/Governor_of_New_Mexico",
      "title_ko": null,
      "description_ko": null
